@@ -9,7 +9,7 @@ Find a role, click **Apply ↗**, and land on the employer's original applicatio
 🏢 **241** companies
 🆕 **16** added in the last 24 hours
 📁 **8** categories with listings
-🕒 Last updated: **November 28, 2026**
+🕒 Last updated: **November 29, 2026**
 
 ## Categories
 
@@ -42,7 +42,7 @@ _14 active listings_
 | Amazon | Supply Chain Manager Intern - Co - op, ROBOTICS - 2027 | North Reading, MA | Co-op | Sep 9 | [Apply ↗](https://www.amazon.jobs/en/jobs/10535281/supply-chain-manager-intern-co-op-robotics-2027) |
 | Ingredion | Supply Chain Data Science Intern | Westchester, IL | Internship | Sep 8 | [Apply ↗](https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Westchester-IL/Global-Supply-Chain-Data-Science-Intern_Req-40226-1) |
 | TikTok | Data Science Intern - Tiktok Shop - Supply Chain & Logistics | Seattle, WA | Internship | May 28 | [Apply ↗](https://lifeattiktok.com/search/7644719084681234741) |
-| Zoox | Supply Chain AI Intern [Summer 2027] 🆕 | Foster City, CA | Summer Internship | — | [Apply ↗](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8) |
+| Zoox | Supply Chain AI Intern [Summer 2027] | Foster City, CA | Summer Internship | — | [Apply ↗](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8) |
 
 <h2 id="operations">⚙️ Operations</h2>
 
@@ -92,15 +92,15 @@ _217 active listings_
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | General Motors | 2027 Intern - Product Management, Vehicle Autonomy (MS or MBA) | Sunnyvale, CA | Internship | Nov 30 | [Apply ↗](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---Product-Management--Vehicle-Autonomy--MS-or-MBA-_JR-202622449) |
-| Total Quality Logistics | Product Management Intern 🆕 | Cincinnati, OH | Internship | Nov 25 | [Apply ↗](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19765) |
-| Total Quality Logistics | AI Product Intern 🆕 | Cincinnati, OH | Internship | Nov 25 | [Apply ↗](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19757) |
-| QuEra Computing | Technical Product Management Intern 🆕 | Boston, MA | Internship | Nov 25 | [Apply ↗](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) |
-| OpenSesame | Product Intern 🆕 | Remote | Internship | Nov 25 | [Apply ↗](https://boards.greenhouse.io/opensesame/jobs/8418204) |
+| Total Quality Logistics | Product Management Intern | Cincinnati, OH | Internship | Nov 25 | [Apply ↗](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19765) |
+| Total Quality Logistics | AI Product Intern | Cincinnati, OH | Internship | Nov 25 | [Apply ↗](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19757) |
+| QuEra Computing | Technical Product Management Intern | Boston, MA | Internship | Nov 25 | [Apply ↗](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) |
+| OpenSesame | Product Intern | Remote | Internship | Nov 25 | [Apply ↗](https://boards.greenhouse.io/opensesame/jobs/8418204) |
 | NVIDIA | Product Management MBA Intern - GenAI Data Strategy 🆕 | Santa Clara, CA | Internship | Nov 25 | [Apply ↗](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) |
 | Nikkiso | Product Management Intern | Huntington Beach, CA | Internship | Nov 25 | [Apply ↗](https://careers-nikkiso.icims.com/jobs/4528/job?mobile=true&needsRedirect=false) |
-| Docusign | Product Manager Intern - Abuse Protection 🆕 | Seattle, WA | Internship | Nov 25 | [Apply ↗](https://careers.docusign.com/jobs/32212?icims=1&lang=en-us) |
-| Docusign | Product Manager Intern 🆕 | Seattle, WA | Internship | Nov 25 | [Apply ↗](https://careers.docusign.com/jobs/32541?icims=1&lang=en-us) |
-| Ancestry | Product Manager Co - op - DNA to Family History - Bridges 🆕 | Remote | Co-op | Nov 25 | [Apply ↗](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505) |
+| Docusign | Product Manager Intern - Abuse Protection | Seattle, WA | Internship | Nov 25 | [Apply ↗](https://careers.docusign.com/jobs/32212?icims=1&lang=en-us) |
+| Docusign | Product Manager Intern | Seattle, WA | Internship | Nov 25 | [Apply ↗](https://careers.docusign.com/jobs/32541?icims=1&lang=en-us) |
+| Ancestry | Product Manager Co - op - DNA to Family History - Bridges | Remote | Co-op | Nov 25 | [Apply ↗](https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Product-Manager-Co-op---DNA-to-Family-History--Bridges-_R003505) |
 | Rubrik | Product Management Intern - Managed Service Provider | Palo Alto, CA | Internship | Nov 24 | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8412766?gh_jid=8412766) |
 | Intuitive Surgical | Product Management MBA Intern | Sunnyvale, CA | Internship | Nov 24 | [Apply ↗](https://jobs.smartrecruiters.com/Intuitive/744000163546809) |
 | M&T Bank | Management Development Program New Grad - Commercial Product Management 🆕 | Buffalo, NY | New Graduate | Nov 23 | [Apply ↗](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Management-Development-Program---Commercial-Product-Management--Buffalo--NY-_R90323) |
