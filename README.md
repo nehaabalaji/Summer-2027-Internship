@@ -5,11 +5,11 @@
 Find a role, click **Apply ↗**, and land on the employer's original application page. No account required.
 
 <!-- JOBS:START -->
-📊 **432** active jobs
-🏢 **241** companies
-🆕 **16** added in the last 24 hours
+📊 **430** active jobs
+🏢 **239** companies
+🆕 **0** added in the last 24 hours
 📁 **8** categories with listings
-🕒 Last updated: **November 29, 2026**
+🕒 Last updated: **November 30, 2026**
 
 ## Categories
 
@@ -87,7 +87,7 @@ _34 active listings_
 
 <h2 id="product-management">💻 Product Management</h2>
 
-_217 active listings_
+_215 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -135,7 +135,6 @@ _217 active listings_
 | Fanatics | Product Intern - Physical Trading Cards | Coppell, TX | Internship | Nov 15 | [Apply ↗](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507757009) |
 | SAS | IoT Product Strategy Intern | Cary, NC | Internship | Nov 14 | [Apply ↗](https://careers-sas.icims.com/jobs/43309/job?mobile=true&needsRedirect=false) |
 | Watts Water | Product Management Co - op | Menomonee Falls, WI | Co-op | Nov 13 | [Apply ↗](https://wattswater.wd5.myworkdayjobs.com/external/job/Menomonee-Falls-WI/Product-Management-Co-op--Jan-June-2027_10017702-1) |
-| Trane Technologies | Product Management Engineering Co - op | Pueblo, CO | Co-op | Nov 13 | [Apply ↗](https://careers.tranetechnologies.com/global/en/job/JR-10435) |
 | Koch Industries | Product Management Intern - Aerospace & Defense Solutions | Georgetown, TX | Internship | Nov 13 | [Apply ↗](https://koch.avature.net/en_US/careers/JobDetail/197821) |
 | FieldPulse | Product Intern | Dallas, TX | Internship | Nov 13 | [Apply ↗](https://ats.rippling.com/fieldpulse/jobs/c62a858b-8eea-47e8-b481-07b9363d509f) |
 | Entegris | Associate Product Manager Intern | Chaska, MN | Internship | Nov 13 | [Apply ↗](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Associate-Product-Manager-Intern_REQ-15844) |
@@ -220,7 +219,6 @@ _217 active listings_
 | C3.ai | AI Product Manager Intern | Redwood City, CA | Internship | Oct 2 | [Apply ↗](https://job-boards.greenhouse.io/c3ascend/jobs/8860562002) |
 | CoStar Group | Associate Product Manager | Sunnyvale, CA | Unknown | Oct 1 | [Apply ↗](https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Sunnyvale-US/Associate-Product-Manager---Sunnyvale--CA_R39946) |
 | BNY | Product Management Intern | Lake Mary, FL | Internship | Oct 1 | [Apply ↗](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82784) |
-| L3Harris Technologies | Product Management Intern | Rochester, NY | Internship | Sep 30 | [Apply ↗](https://jobs.l3harris.com/job/Rochester-Product-Management-Intern-(Rochester,-NY)-NY-14610-1839/1433689700/?ats=successfactors) |
 | CarGurus | Product Management Intern | Boston, MA | Internship | Sep 30 | [Apply ↗](https://job-boards.greenhouse.io/ecjobb/jobs/8230686) |
 | Adobe | MBA Intern - Product Manager | San Jose, CA | Internship | Sep 30 | [Apply ↗](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Product-Manager_R172261) |
 | Epic Games | Product Management Intern | Cary, NC | Internship | Sep 29 | [Apply ↗](https://epicgames.com/careers/jobs/6161289004?gh_jid=6161289004) |
@@ -291,8 +289,10 @@ _217 active listings_
 | TikTok | AI Safety Evaluation & Governance Product Manager Intern - Multiple Teams | San Jose, CA | Internship | Aug 11 | [Apply ↗](https://lifeattiktok.com/search/7670529537944766773) |
 | Red Ventures | Associate Product Manager - AI | Charlotte, NC | Unknown | Aug 11 | [Apply ↗](https://www.redventures.com/careers/positions/open?gh_jid=8092530) |
 | OpusClip | AI Product Management Intern | Mountain View, CA | Internship | Aug 11 | [Apply ↗](https://jobs.ashbyhq.com/opusclip/501d374d-7d4f-4889-bc53-0a1fd16253ea/application?embed=true) |
+| LPL Financial Holdings | Product Management New Grad - Product | Austin, TX | New Graduate | Aug 10 | [Apply ↗](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Product_R-052468-1) |
+| LPL Financial Holdings | Product Intern - Product | Austin, TX | Internship | Aug 10 | [Apply ↗](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918) |
 
-_Showing the 200 newest listings. 17 more are stored in `data/jobs.json`._
+_Showing the 200 newest listings. 15 more are stored in `data/jobs.json`._
 
 <h2 id="procurement--sourcing">🛒 Procurement & Sourcing</h2>
 
