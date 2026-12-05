@@ -27,7 +27,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -60,7 +60,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -93,7 +93,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -126,7 +126,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -159,7 +159,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -192,7 +192,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -225,7 +225,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -258,7 +258,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -291,7 +291,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -324,7 +324,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -357,7 +357,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -458,7 +458,7 @@
     "active": true,
     "last_verified": "2026-12-04",
     "needs_review": false,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
@@ -753,7 +753,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -1349,7 +1349,7 @@
     "active": true,
     "last_verified": "2026-12-04",
     "needs_review": false,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
@@ -1445,10 +1445,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": true,
+    "active": false,
     "last_verified": "2026-12-04",
     "needs_review": false,
-    "consecutive_misses": 1,
+    "consecutive_misses": 2,
     "seed": false
   },
   {
@@ -1512,7 +1512,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -2039,10 +2039,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -2138,10 +2138,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": true,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -2270,10 +2270,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -2303,10 +2303,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": true,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -2369,10 +2369,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -2402,10 +2402,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -2568,7 +2568,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -2601,7 +2601,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -2633,10 +2633,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -2732,10 +2732,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -2765,10 +2765,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -2798,10 +2798,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -2831,10 +2831,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -2865,7 +2865,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -2898,7 +2898,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -2931,7 +2931,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -2996,10 +2996,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": true,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -3129,7 +3129,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -3194,10 +3194,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -3227,10 +3227,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -3260,10 +3260,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -3294,7 +3294,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -3690,7 +3690,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -3723,7 +3723,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -4152,7 +4152,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -4317,7 +4317,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 1,
     "seed": false
@@ -4448,10 +4448,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -4481,10 +4481,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -4515,7 +4515,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -4614,7 +4614,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -4746,7 +4746,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -5009,10 +5009,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -5142,7 +5142,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -5208,7 +5208,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -5241,7 +5241,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -5307,7 +5307,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -5340,7 +5340,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -5670,7 +5670,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -5769,7 +5769,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -6132,7 +6132,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -6264,7 +6264,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -6297,7 +6297,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -6363,7 +6363,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -6660,7 +6660,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -6726,7 +6726,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -7155,7 +7155,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -7320,7 +7320,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -7617,7 +7617,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -7914,7 +7914,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -7980,7 +7980,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -8013,7 +8013,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -8079,7 +8079,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -8111,10 +8111,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -8145,7 +8145,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -8211,7 +8211,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -8376,7 +8376,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -8507,10 +8507,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -9795,7 +9795,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -9993,7 +9993,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -10488,7 +10488,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -10587,7 +10587,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -10686,7 +10686,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -10719,7 +10719,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -10851,7 +10851,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -11213,10 +11213,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -11247,7 +11247,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -11280,7 +11280,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -11313,7 +11313,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -11346,7 +11346,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -11379,7 +11379,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -11412,7 +11412,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -11511,7 +11511,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -11544,7 +11544,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -11610,7 +11610,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -11643,7 +11643,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -11775,7 +11775,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -12039,7 +12039,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -12402,7 +12402,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -13095,7 +13095,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -13128,7 +13128,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -13557,7 +13557,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -13722,7 +13722,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -13920,7 +13920,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -14151,7 +14151,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -14415,7 +14415,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -14613,7 +14613,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -14646,7 +14646,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -14778,7 +14778,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -14844,7 +14844,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -15108,7 +15108,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -15273,7 +15273,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -15339,7 +15339,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -15438,7 +15438,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -15504,7 +15504,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -15867,7 +15867,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -16296,7 +16296,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -16329,7 +16329,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -16560,7 +16560,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -16692,7 +16692,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -16857,7 +16857,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -16989,7 +16989,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -17022,7 +17022,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -17682,7 +17682,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -17814,7 +17814,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -17847,7 +17847,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -18276,7 +18276,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -18309,7 +18309,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -18342,7 +18342,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -18473,10 +18473,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-11-13",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -18507,7 +18507,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -18903,7 +18903,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -18936,7 +18936,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -18969,7 +18969,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -19035,7 +19035,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -19068,7 +19068,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -19167,7 +19167,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -19233,7 +19233,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -19332,7 +19332,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -19596,7 +19596,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -19728,7 +19728,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -19761,7 +19761,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -19794,7 +19794,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -19926,7 +19926,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -19959,7 +19959,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -20025,7 +20025,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -20058,7 +20058,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -20124,7 +20124,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -20256,7 +20256,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -20289,7 +20289,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -20322,7 +20322,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -20355,7 +20355,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -20388,7 +20388,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -20520,7 +20520,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -20586,7 +20586,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -20619,7 +20619,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -20751,7 +20751,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -20850,7 +20850,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -20883,7 +20883,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -20916,7 +20916,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -21147,7 +21147,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -21179,10 +21179,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -21212,10 +21212,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": true,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -21246,7 +21246,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -21279,7 +21279,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -21378,7 +21378,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -21411,7 +21411,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -21444,7 +21444,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -21477,7 +21477,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -21510,7 +21510,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -21774,7 +21774,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -21840,7 +21840,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -21873,7 +21873,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -22170,7 +22170,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -22368,7 +22368,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -22401,7 +22401,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -22434,7 +22434,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -22500,7 +22500,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -22533,7 +22533,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -22566,7 +22566,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -22632,7 +22632,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -22896,7 +22896,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -22929,7 +22929,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -22962,7 +22962,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -22995,7 +22995,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -23061,7 +23061,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -23226,7 +23226,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -23292,7 +23292,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -23457,7 +23457,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -23523,7 +23523,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -23556,7 +23556,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -23589,7 +23589,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -23622,7 +23622,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -23721,7 +23721,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -23754,7 +23754,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -23787,7 +23787,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -23820,7 +23820,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -24084,7 +24084,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -24216,7 +24216,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -24249,7 +24249,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -24282,7 +24282,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -24315,7 +24315,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -24513,7 +24513,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -24579,7 +24579,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -24612,7 +24612,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -24645,7 +24645,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -24678,7 +24678,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -24744,7 +24744,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -24942,7 +24942,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -25503,7 +25503,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -25569,7 +25569,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -25635,7 +25635,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -25668,7 +25668,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -25734,7 +25734,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -25767,7 +25767,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -25800,7 +25800,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -25833,7 +25833,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -25899,7 +25899,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -25965,7 +25965,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -25998,7 +25998,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -26031,7 +26031,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -26132,7 +26132,7 @@
     "active": true,
     "last_verified": "2026-12-04",
     "needs_review": false,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
@@ -26229,7 +26229,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -26262,7 +26262,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -26295,7 +26295,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -26328,7 +26328,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -26361,7 +26361,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -26393,10 +26393,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": true,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -26691,7 +26691,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -26724,7 +26724,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -26757,7 +26757,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -26789,10 +26789,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": true,
+    "active": false,
     "last_verified": "2026-12-04",
     "needs_review": false,
-    "consecutive_misses": 1,
+    "consecutive_misses": 2,
     "seed": false
   },
   {
@@ -26856,7 +26856,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -26988,7 +26988,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -27021,7 +27021,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -27219,7 +27219,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -27252,7 +27252,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -27318,7 +27318,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -27384,7 +27384,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -27549,7 +27549,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -27582,7 +27582,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -27648,7 +27648,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -27714,7 +27714,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -27747,7 +27747,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -27780,7 +27780,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -27813,7 +27813,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -27945,7 +27945,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28010,10 +28010,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -28110,7 +28110,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28143,7 +28143,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28176,7 +28176,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28241,10 +28241,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -28275,7 +28275,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28308,7 +28308,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28341,7 +28341,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28374,7 +28374,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28407,7 +28407,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28440,7 +28440,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28473,7 +28473,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28572,7 +28572,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28605,7 +28605,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28671,7 +28671,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28770,7 +28770,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28836,7 +28836,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28935,7 +28935,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -28968,7 +28968,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29001,7 +29001,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29067,7 +29067,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29100,7 +29100,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29133,7 +29133,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -29166,7 +29166,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29232,7 +29232,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29265,7 +29265,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29298,7 +29298,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -29331,7 +29331,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29364,7 +29364,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29397,7 +29397,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29430,7 +29430,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29496,7 +29496,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29661,7 +29661,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29694,7 +29694,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29760,7 +29760,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -29793,7 +29793,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29826,7 +29826,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29859,7 +29859,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -29892,7 +29892,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -30056,10 +30056,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": true,
+    "active": false,
     "last_verified": "2026-12-04",
     "needs_review": true,
-    "consecutive_misses": 1,
+    "consecutive_misses": 2,
     "seed": false
   },
   {
@@ -30156,7 +30156,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -30189,7 +30189,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -30222,7 +30222,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -30354,7 +30354,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -30387,7 +30387,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -30420,7 +30420,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -30453,7 +30453,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -30486,7 +30486,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -30552,7 +30552,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -30585,7 +30585,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -30618,7 +30618,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -30651,7 +30651,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -30717,7 +30717,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -30750,7 +30750,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -30816,7 +30816,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -30882,7 +30882,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -30981,7 +30981,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -31047,7 +31047,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31146,7 +31146,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31179,7 +31179,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31212,7 +31212,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31278,7 +31278,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31311,7 +31311,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -31410,7 +31410,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31443,7 +31443,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31476,7 +31476,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -31509,7 +31509,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31542,7 +31542,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31575,7 +31575,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31608,7 +31608,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31641,7 +31641,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31674,7 +31674,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31707,7 +31707,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31740,7 +31740,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31773,7 +31773,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31872,7 +31872,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31905,7 +31905,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -31938,7 +31938,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -31971,7 +31971,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32004,7 +32004,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32037,7 +32037,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32070,7 +32070,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -32103,7 +32103,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32136,7 +32136,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32169,7 +32169,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32202,7 +32202,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32235,7 +32235,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32268,7 +32268,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32301,7 +32301,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32334,7 +32334,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32367,7 +32367,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32400,7 +32400,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32466,7 +32466,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32499,7 +32499,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32532,7 +32532,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32565,7 +32565,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32598,7 +32598,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -32631,7 +32631,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32664,7 +32664,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32697,7 +32697,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32730,7 +32730,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32763,7 +32763,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32796,7 +32796,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32829,7 +32829,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32862,7 +32862,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32895,7 +32895,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32928,7 +32928,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -32961,7 +32961,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33060,7 +33060,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33093,7 +33093,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33126,7 +33126,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33159,7 +33159,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33192,7 +33192,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33225,7 +33225,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33258,7 +33258,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33291,7 +33291,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -33324,7 +33324,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33357,7 +33357,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33390,7 +33390,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33423,7 +33423,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33456,7 +33456,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33489,7 +33489,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33522,7 +33522,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33555,7 +33555,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33621,7 +33621,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33654,7 +33654,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33687,7 +33687,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33720,7 +33720,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33753,7 +33753,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33786,7 +33786,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33852,7 +33852,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -33885,7 +33885,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33918,7 +33918,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": true,
     "consecutive_misses": 0,
     "seed": false
@@ -33951,7 +33951,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -33984,7 +33984,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -34017,7 +34017,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -34050,7 +34050,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -34083,7 +34083,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -34116,7 +34116,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -34149,7 +34149,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -34182,7 +34182,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -34215,7 +34215,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -34248,7 +34248,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -34281,7 +34281,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -34314,7 +34314,7 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
@@ -34347,7 +34347,139 @@
     "salary_currency": null,
     "sponsorship": "Unknown",
     "active": true,
-    "last_verified": "2026-12-04",
+    "last_verified": "2026-12-05",
+    "needs_review": false,
+    "consecutive_misses": 0,
+    "seed": false
+  },
+  {
+    "id": "tiktok-5b5c0a7b-0ccc-4995-b825-529ecad4e2f1",
+    "company": "TikTok",
+    "company_logo": "",
+    "title": "Product Operations Project Intern - Search Model Data",
+    "normalized_title": "product operations project intern search model data",
+    "location": "San Jose, CA",
+    "city": "San Jose",
+    "state": "CA",
+    "country": "United States",
+    "category": "Product Management",
+    "subcategory": "product operations",
+    "category_confidence": 1.0,
+    "job_type": "Internship",
+    "work_arrangement": "Unknown",
+    "date_posted": "2026-12-04",
+    "date_discovered": "2026-12-05",
+    "application_url": "https://lifeattiktok.com/search/7715241627905100037",
+    "source_url": "https://lifeattiktok.com/search/7715241627905100037",
+    "source": "SimplifyJobs GitHub (Summer Internships)",
+    "source_key": "simplify_summer",
+    "source_job_id": "5b5c0a7b-0ccc-4995-b825-529ecad4e2f1",
+    "description": "AI/ML/Data",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "sponsorship": "Unknown",
+    "active": true,
+    "last_verified": "2026-12-05",
+    "needs_review": false,
+    "consecutive_misses": 0,
+    "seed": false
+  },
+  {
+    "id": "tanium-7bcc8332-22cd-4f64-a9c2-53bcd3f8c0dc",
+    "company": "Tanium",
+    "company_logo": "",
+    "title": "Product Management Intern",
+    "normalized_title": "product management intern",
+    "location": "Durham, NC",
+    "city": "Durham",
+    "state": "NC",
+    "country": "United States",
+    "category": "Product Management",
+    "subcategory": "product management",
+    "category_confidence": 1.0,
+    "job_type": "Internship",
+    "work_arrangement": "Unknown",
+    "date_posted": "2026-12-04",
+    "date_discovered": "2026-12-05",
+    "application_url": "https://job-boards.greenhouse.io/tanium/jobs/8181019",
+    "source_url": "https://job-boards.greenhouse.io/tanium/jobs/8181019",
+    "source": "SimplifyJobs GitHub (Summer Internships)",
+    "source_key": "simplify_summer",
+    "source_job_id": "7bcc8332-22cd-4f64-a9c2-53bcd3f8c0dc",
+    "description": "Product",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "sponsorship": "Unknown",
+    "active": true,
+    "last_verified": "2026-12-05",
+    "needs_review": false,
+    "consecutive_misses": 0,
+    "seed": false
+  },
+  {
+    "id": "skanska-77b437d8-3651-45a8-87be-06c97a7cf843",
+    "company": "Skanska",
+    "company_logo": "",
+    "title": "Data Intern",
+    "normalized_title": "data intern",
+    "location": "Charlotte, NC",
+    "city": "Charlotte",
+    "state": "NC",
+    "country": "United States",
+    "category": "Business Analytics",
+    "subcategory": "data intern",
+    "category_confidence": 1.0,
+    "job_type": "Internship",
+    "work_arrangement": "Unknown",
+    "date_posted": "2026-12-04",
+    "date_discovered": "2026-12-05",
+    "application_url": "https://careers-skanska.icims.com/jobs/10788/job?mobile=true&needsRedirect=false",
+    "source_url": "https://careers-skanska.icims.com/jobs/10788/job?mobile=true&needsRedirect=false",
+    "source": "SimplifyJobs GitHub (Summer Internships)",
+    "source_key": "simplify_summer",
+    "source_job_id": "77b437d8-3651-45a8-87be-06c97a7cf843",
+    "description": "AI/ML/Data",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "sponsorship": "Unknown",
+    "active": true,
+    "last_verified": "2026-12-05",
+    "needs_review": false,
+    "consecutive_misses": 0,
+    "seed": false
+  },
+  {
+    "id": "terrapower-c877731f-88a4-44d1-85b7-eab9d5e72212",
+    "company": "TerraPower",
+    "company_logo": "",
+    "title": "Operations Technical Data Intern",
+    "normalized_title": "operations technical data intern",
+    "location": "Everett, WA",
+    "city": "Everett",
+    "state": "WA",
+    "country": "United States",
+    "category": "Business Analytics",
+    "subcategory": "data intern",
+    "category_confidence": 1.0,
+    "job_type": "Internship",
+    "work_arrangement": "Unknown",
+    "date_posted": "2026-12-05",
+    "date_discovered": "2026-12-05",
+    "application_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009",
+    "source_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009",
+    "source": "SimplifyJobs GitHub (Summer Internships)",
+    "source_key": "simplify_summer",
+    "source_job_id": "c877731f-88a4-44d1-85b7-eab9d5e72212",
+    "description": "AI/ML/Data",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "sponsorship": "Unknown",
+    "active": true,
+    "last_verified": "2026-12-05",
     "needs_review": false,
     "consecutive_misses": 0,
     "seed": false
