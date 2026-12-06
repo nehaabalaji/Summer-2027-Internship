@@ -5,9 +5,9 @@
 Find a role, click **Apply ↗**, and land on the employer's original application page. No account required.
 
 <!-- JOBS:START -->
-📊 **399** active jobs
-🏢 **235** companies
-🆕 **5** added in the last 24 hours
+📊 **401** active jobs
+🏢 **237** companies
+🆕 **7** added in the last 24 hours
 📁 **8** categories with listings
 🕒 Last updated: **December 6, 2026**
 
@@ -82,13 +82,14 @@ _30 active listings_
 
 <h2 id="product-management">💻 Product Management</h2>
 
-_195 active listings_
+_197 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | TikTok | Product Operations Project Intern - Search Model Data 🆕 | San Jose, CA | Internship | Dec 4 | [Apply ↗](https://lifeattiktok.com/search/7715241627905100037) |
 | Tanium | Product Management Intern 🆕 | Durham, NC | Internship | Dec 4 | [Apply ↗](https://job-boards.greenhouse.io/tanium/jobs/8181019) |
 | REGENT | Product Strategy Intern 🆕 | North Kingstown, RI | Internship | Dec 4 | [Apply ↗](https://jobs.ashbyhq.com/regent/0b323eda-0f0e-4e8f-bb02-d576f319c3b1/application?embed=true) |
+| TE Connectivity | Product Management Intern 🆕 | Middletown, PA | Internship | Dec 3 | [Apply ↗](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) |
 | Life Time | Digital Product Analyst Intern 🆕 | Chanhassen, MN | Internship | Dec 3 | [Apply ↗](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/Digital-Product-Analyst-Intern_R-178180) |
 | Lennox International | Product Management Intern 🆕 | Columbia, SC | Internship | Dec 3 | [Apply ↗](https://uscareers-lennox.icims.com/jobs/59840/job?mobile=true&needsRedirect=false) |
 | Honeywell | Product Management Intern 🆕 | Richardson, TX | Internship | Dec 3 | [Apply ↗](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518) |
@@ -217,6 +218,7 @@ _195 active listings_
 | M&T Bank | Forward Deployed Digital Product Analyst New Grad - IS | Wilmington, DE | New Graduate | Sep 28 | [Apply ↗](https://mtb.wd5.myworkdayjobs.com/Campus/job/Wilmington-DE/XMLNAME-2027-Management-Development-Program---IS-Forward-Deployed-Product-Analyst---Wilmington--DE-_R89998) |
 | Alto-Shaam | Associate Product Manager | Menomonee Falls, WI | Unknown | Sep 28 | [Apply ↗](https://jobs.smartrecruiters.com/Alto-Shaam/744000152265170) |
 | W.R. Berkley | Product Management Analyst Intern | Urbandale, IA | Internship | Sep 25 | [Apply ↗](https://careers-berkley.icims.com/jobs/14461/job?mobile=true&needsRedirect=false) |
+| Colgate-Palmolive | Digital Product Management Intern 🆕 | Overland Park, KS | Internship | Sep 23 | [Apply ↗](https://jobs.colgate.com/job/Overland-Park-Digital-Product-Management-Intern-KS-66062/1433024300/?ats=successfactors) |
 | Rivian | MBA Intern Co - op - Product Management Product Development | Palo Alto, CA | Co-op | Sep 22 | [Apply ↗](https://careers.rivian.com/jobs/33793?icims=1) |
 | ByteDance | Product Management Project Intern - Global Payment | San Jose, CA | Internship | Sep 22 | [Apply ↗](https://jobs.bytedance.com/en/position/7686394581777631541/detail) |
 | Hard Rock Digital | Associate Product Manager - Associate Game Producer - Casino Games | Hollywood, FL | Unknown | Sep 21 | [Apply ↗](https://hardrockdigital.recruitee.com/o/associate-product-manager-associate-game-producer-casino-games) |
