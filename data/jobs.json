@@ -21827,13 +21827,13 @@
     "category_confidence": 1.0,
     "job_type": "Internship",
     "work_arrangement": "Unknown",
-    "date_posted": "2026-10-13",
+    "date_posted": "2026-12-07",
     "date_discovered": "2026-10-14",
-    "application_url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900",
-    "source_url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900",
+    "application_url": "https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900-1",
+    "source_url": "https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900-1",
     "source": "SimplifyJobs GitHub (Summer Internships)",
     "source_key": "simplify_summer",
-    "source_job_id": "dc12ad6e-94a3-4674-995b-d23b3b5013e8",
+    "source_job_id": "9ea1aed1-67ca-428e-af53-2a7a4c8636cb",
     "description": "Product",
     "salary_min": null,
     "salary_max": null,
@@ -28574,7 +28574,7 @@
     "active": true,
     "last_verified": "2026-12-07",
     "needs_review": false,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
@@ -31148,7 +31148,7 @@
     "active": true,
     "last_verified": "2026-12-07",
     "needs_review": false,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
@@ -33095,7 +33095,7 @@
     "active": true,
     "last_verified": "2026-12-07",
     "needs_review": false,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
@@ -33854,7 +33854,7 @@
     "active": true,
     "last_verified": "2026-12-07",
     "needs_review": true,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
@@ -33887,7 +33887,7 @@
     "active": true,
     "last_verified": "2026-12-07",
     "needs_review": false,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
