@@ -5,11 +5,11 @@
 Find a role, click **Apply ↗**, and land on the employer's original application page. No account required.
 
 <!-- JOBS:START -->
-📊 **400** active jobs
-🏢 **236** companies
-🆕 **8** added in the last 24 hours
+📊 **399** active jobs
+🏢 **235** companies
+🆕 **3** added in the last 24 hours
 📁 **8** categories with listings
-🕒 Last updated: **December 6, 2026**
+🕒 Last updated: **December 7, 2026**
 
 ## Categories
 
@@ -83,22 +83,21 @@ _31 active listings_
 
 <h2 id="product-management">💻 Product Management</h2>
 
-_195 active listings_
+_194 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | TikTok | Product Operations Project Intern - Search Model Data 🆕 | San Jose, CA | Internship | Dec 4 | [Apply ↗](https://lifeattiktok.com/search/7715241627905100037) |
 | Tanium | Product Management Intern 🆕 | Durham, NC | Internship | Dec 4 | [Apply ↗](https://job-boards.greenhouse.io/tanium/jobs/8181019) |
-| REGENT | Product Strategy Intern 🆕 | North Kingstown, RI | Internship | Dec 4 | [Apply ↗](https://jobs.ashbyhq.com/regent/0b323eda-0f0e-4e8f-bb02-d576f319c3b1/application?embed=true) |
+| REGENT | Product Strategy Intern | North Kingstown, RI | Internship | Dec 4 | [Apply ↗](https://jobs.ashbyhq.com/regent/0b323eda-0f0e-4e8f-bb02-d576f319c3b1/application?embed=true) |
 | TE Connectivity | Product Management Intern 🆕 | Middletown, PA | Internship | Dec 3 | [Apply ↗](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) |
-| Life Time | Digital Product Analyst Intern 🆕 | Chanhassen, MN | Internship | Dec 3 | [Apply ↗](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/Digital-Product-Analyst-Intern_R-178180) |
-| Lennox International | Product Management Intern 🆕 | Columbia, SC | Internship | Dec 3 | [Apply ↗](https://uscareers-lennox.icims.com/jobs/59840/job?mobile=true&needsRedirect=false) |
-| Honeywell | Product Management Intern 🆕 | Richardson, TX | Internship | Dec 3 | [Apply ↗](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518) |
-| Elevance Health | Behavioral Health Product Management Intern 🆕 | Atlanta, GA | Internship | Dec 3 | [Apply ↗](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Behavioral-Health-Product-Management-Intern--Summer-2027_JR211600-1) |
+| Life Time | Digital Product Analyst Intern | Chanhassen, MN | Internship | Dec 3 | [Apply ↗](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/Digital-Product-Analyst-Intern_R-178180) |
+| Lennox International | Product Management Intern | Columbia, SC | Internship | Dec 3 | [Apply ↗](https://uscareers-lennox.icims.com/jobs/59840/job?mobile=true&needsRedirect=false) |
+| Honeywell | Product Management Intern | Richardson, TX | Internship | Dec 3 | [Apply ↗](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518) |
+| Elevance Health | Behavioral Health Product Management Intern | Atlanta, GA | Internship | Dec 3 | [Apply ↗](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Behavioral-Health-Product-Management-Intern--Summer-2027_JR211600-1) |
 | State Street | Liquidity Product Intern - Liquidity Product Team | Boston, MA | Internship | Dec 2 | [Apply ↗](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Office---Liquidity-Product-Team--Summer-Internship-2027_R-801794) |
 | Arch Capital Group | Digital Product Management Intern | Greensboro, NC | Internship | Dec 2 | [Apply ↗](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) |
 | Veradigm | Product Management Intern | Raleigh, NC | Internship | Dec 1 | [Apply ↗](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) |
-| United Educators | Product Management Intern | Bethesda, MD | Internship | Dec 1 | [Apply ↗](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007) |
 | Podium | Product Intern | Lehi, UT | Internship | Dec 1 | [Apply ↗](https://job-boards.greenhouse.io/podium81/jobs/8395930) |
 | Lennox International | Product Management Intern | Richardson, TX | Internship | Dec 1 | [Apply ↗](https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false) |
 | General Motors | 2027 Intern - Product Management, Vehicle Autonomy (MS or MBA) | Sunnyvale, CA | Internship | Nov 30 | [Apply ↗](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---Product-Management--Vehicle-Autonomy--MS-or-MBA-_JR-202622449) |
@@ -314,9 +313,9 @@ _98 active listings_
 | TerraPower | Operations Technical Data Intern 🆕 | Everett, WA | Internship | Dec 5 | [Apply ↗](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) |
 | KLA | Materials Science & Data Analytics R&D Intern 🆕 | Milpitas, CA | Internship | Dec 5 | [Apply ↗](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463) |
 | Skanska | Data Intern 🆕 | Charlotte, NC | Internship | Dec 4 | [Apply ↗](https://careers-skanska.icims.com/jobs/10788/job?mobile=true&needsRedirect=false) |
-| Starkey | Systems Engineering Intern - Data Analytics 🆕 | Eden Prairie, MN | Internship | Dec 3 | [Apply ↗](https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816) |
-| GlobalFoundries | Commercial Data & Insights Intern 🆕 | Austin, TX | Internship | Dec 3 | [Apply ↗](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230) |
-| Blue Cross Blue Shield of Massachusetts | Healthcare Data Analytics & Cost Reporting Intern 🆕 | Hingham, MA | Internship | Dec 3 | [Apply ↗](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) |
+| Starkey | Systems Engineering Intern - Data Analytics | Eden Prairie, MN | Internship | Dec 3 | [Apply ↗](https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816) |
+| GlobalFoundries | Commercial Data & Insights Intern | Austin, TX | Internship | Dec 3 | [Apply ↗](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230) |
+| Blue Cross Blue Shield of Massachusetts | Healthcare Data Analytics & Cost Reporting Intern | Hingham, MA | Internship | Dec 3 | [Apply ↗](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) |
 | Red Bull | Data Analytics & CRM Intern | Harrison, NJ | Internship | Dec 2 | [Apply ↗](https://jobs.smartrecruiters.com/RedBull/744000164823832) |
 | 7-Eleven | Customer Insights Intern | Irving, TX | Internship | Dec 2 | [Apply ↗](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Customer-Insights-Intern_R26_6025) |
 | State of Nebraska | Data Intern | Lincoln, NE | Internship | Dec 1 | [Apply ↗](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Data-Internship--Spring-2027-_JR2026-00030841-1) |
