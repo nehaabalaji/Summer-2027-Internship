@@ -5,11 +5,11 @@
 Find a role, click **Apply ↗**, and land on the employer's original application page. No account required.
 
 <!-- JOBS:START -->
-📊 **397** active jobs
-🏢 **232** companies
-🆕 **9** added in the last 24 hours
+📊 **405** active jobs
+🏢 **237** companies
+🆕 **13** added in the last 24 hours
 📁 **8** categories with listings
-🕒 Last updated: **December 9, 2026**
+🕒 Last updated: **December 10, 2026**
 
 ## Categories
 
@@ -25,10 +25,12 @@ Find a role, click **Apply ↗**, and land on the employer's original applicatio
 
 <h2 id="supply-chain">📦 Supply Chain</h2>
 
-_15 active listings_
+_17 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| Lucid Motors | Intern, Supply Chain - Summer 2027 🆕 | Newark, CA | Summer Internship | Dec 9 | [Apply ↗](https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007) |
+| Lucid Motors | Intern, Supply Chain - Summer 2027 🆕 | Phoenix, AZ | Summer Internship | Dec 9 | [Apply ↗](https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007) |
 | Lucid Motors | Supply Chain Intern - Business Operations, Summer 2027 🆕 | Southfield, MI | Summer Internship | Dec 8 | [Apply ↗](https://lucidmotors.com/careers/search/5290872007?gh_jid=5290872007) |
 | Lucid Motors | Intern, Supply Chain - Summer 2027 🆕 | Southfield, MI | Summer Internship | Dec 8 | [Apply ↗](https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007) |
 | Staples | Supply Chain Data & AI Intern | Framingham, MA | Internship | Nov 30 | [Apply ↗](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77704) |
@@ -47,10 +49,11 @@ _15 active listings_
 
 <h2 id="operations">⚙️ Operations</h2>
 
-_29 active listings_
+_30 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| Sanofi | Operational Excellence Digital Analytics Co - op 🆕 | Framingham, MA | Co-op | Dec 9 | [Apply ↗](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1) |
 | Philips | Service Operations Intern | Bedford, MA | Internship | Dec 6 | [Apply ↗](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Service-Operations---Bedford--MA---Summer-2027_596710) |
 | Amazon | Area Manager Intern - Summer 2027 (Colorado), University Recruiting | Loveland, CO | Summer Internship | Nov 25 | [Apply ↗](https://www.amazon.jobs/en/jobs/10614085/area-manager-intern-summer-2027-colorado-university-recruiting) |
 | Plains All American Pipeline | Operations Management System Intern - Digital & AI Innovation | Houston, TX | Internship | Nov 20 | [Apply ↗](https://plains.wd1.myworkdayjobs.com/plains/job/Houston-TX/Intern--Operations-Management-System--Digital---AI-Innovation_R0015266-1) |
@@ -78,15 +81,17 @@ _29 active listings_
 | Amazon | Area Manager Intern - Summer 2027 (MO, OH, KY) | Akron, OH | Summer Internship | Aug 5 | [Apply ↗](https://www.amazon.jobs/en/jobs/10493329/area-manager-intern-summer-2027-mo-oh-ky) |
 | Amazon | Area Manager Intern - Summer 2027 (AL, FL, GA, NC, SC), University Recruiting | Atlanta, GA | Summer Internship | Aug 5 | [Apply ↗](https://www.amazon.jobs/en/jobs/10493095/area-manager-intern-summer-2027-al-fl-ga-nc-sc-university-recruiting) |
 | Amazon | Pathways Operations Manager Intern - Summer 2027 (Nationwide Opportunities) | Seattle, WA | Summer Internship | Aug 3 | [Apply ↗](https://www.amazon.jobs/en/jobs/10491075/pathways-operations-manager-intern-summer-2027-nationwide-opportunities) |
-| Zoox | Process Improvement Intern (L) [Summer 2027] | Foster City, CA | Summer Internship | — | [Apply ↗](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f) |
+| Zoox | Process Improvement Intern [Summer 2027] | Foster City, CA | Summer Internship | — | [Apply ↗](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f) |
 | Zoox | Process Improvement Intern (A) [ Summer 2027] | Foster City, CA | Summer Internship | — | [Apply ↗](https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852) |
 
 <h2 id="product-management">💻 Product Management</h2>
 
-_194 active listings_
+_196 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| Smartsheet | Product Management Intern - Vsactual Team 🆕 | Bellevue, WA | Internship | Dec 9 | [Apply ↗](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) |
+| Sallie Mae | College Intern - Product Management - Student Lending 🆕 | Newark, DE | Internship | Dec 9 | [Apply ↗](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743) |
 | RAVE Aerospace | Product Management Intern 🆕 | Brea, CA | Internship | Dec 8 | [Apply ↗](https://apply.workable.com/raveaerospace/j/3DB5554B06/apply) |
 | NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Santa Clara, CA | Internship | Dec 8 | [Apply ↗](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) |
 | FieldPulse | AI Product Manager Intern 🆕 | Dallas, TX | Internship | Dec 8 | [Apply ↗](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) |
@@ -306,10 +311,13 @@ _3 active listings_
 
 <h2 id="business-analytics">📊 Business Analytics</h2>
 
-_97 active listings_
+_100 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| Westinghouse Electric Company | Summer Intern - Reporting & Analytics 🆕 | Cranberry Township, PA | Summer Internship | Dec 9 | [Apply ↗](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors) |
+| Emerson Collective | Data Intern 🆕 | Chicago, IL | Internship | Dec 9 | [Apply ↗](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) |
+| Callaway Golf | Business Data Reporting and Analytics Intern 🆕 | Carlsbad, CA | Internship | Dec 9 | [Apply ↗](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991) |
 | Viking Forest Products | Business Analytics Intern - Trading Operations 🆕 | Eden Prairie, MN | Internship | Dec 8 | [Apply ↗](https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern) |
 | Keysight Technologies | AI and Business Analytics Intern 🆕 | Santa Rosa, CA | Internship | Dec 8 | [Apply ↗](https://jobs.keysight.com/jobs/58523?icims=1&lang=en-us) |
 | AeroVironment | Data Analytics and GenAI Intern 🆕 | Albuquerque, NM | Internship | Dec 7 | [Apply ↗](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515) |
@@ -319,7 +327,6 @@ _97 active listings_
 | Blue Cross Blue Shield of Massachusetts | Healthcare Data Analytics & Cost Reporting Intern | Hingham, MA | Internship | Dec 3 | [Apply ↗](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) |
 | Red Bull | Data Analytics & CRM Intern | Harrison, NJ | Internship | Dec 2 | [Apply ↗](https://jobs.smartrecruiters.com/RedBull/744000164823832) |
 | 7-Eleven | Customer Insights Intern | Irving, TX | Internship | Dec 2 | [Apply ↗](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Customer-Insights-Intern_R26_6025) |
-| State of Nebraska | Data Intern | Lincoln, NE | Internship | Dec 1 | [Apply ↗](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Data-Internship--Spring-2027-_JR2026-00030841-1) |
 | Shamrock Foods Company | Data Analytics Engineer Intern | Phoenix, AZ | Internship | Dec 1 | [Apply ↗](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) |
 | Grand Canyon Education | K12 Educational Development Intern - Data Analytics Student Worker | Phoenix, AZ | Internship | Dec 1 | [Apply ↗](https://gcu.wd1.myworkdayjobs.com/GCEC/job/AZ-Phoenix/K12-Educational-Development---Data-Analytics-Student-Worker--NFWS-_R000069921-1) |
 | Signet Jewelers | Business Analyst Intern | Akron, OH | Internship | Nov 30 | [Apply ↗](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Business-Analyst-Intern--Remote-_REQ_84702) |
@@ -388,6 +395,7 @@ _97 active listings_
 | Zekelman Industries | Business Intelligence Intern - Program Development | Austin, TX | Internship | Sep 23 | [Apply ↗](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Troy-MI/Intern--Business-Intelligence_JR002769) |
 | Esri | Enterprise Business Intelligence Intern | Redlands, CA | Internship | Sep 22 | [Apply ↗](https://job-boards.greenhouse.io/studentprogram/jobs/5246028007) |
 | Koch Industries | Business Analytics & Insights Intern | Green Bay, WI | Internship | Sep 21 | [Apply ↗](https://koch.avature.net/en_US/careers/JobDetail/194813) |
+| QTS | Tableau Analytics and Business Intelligence Intern | Overland Park, KS | Internship | Sep 15 | [Apply ↗](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/Overland-Park-KS/Summer-2027-Internship--Tableau-Analytics-and-Business-Intelligence_R2026-2090) |
 | Dairyland Power Cooperative | Business Analyst Intern | La Crosse, WI | Internship | Sep 15 | [Apply ↗](https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Business-Analyst-Intern_JR101065) |
 | 3M | Business Analyst Intern - Consumer Business Group | Maplewood, MN | Internship | Sep 14 | [Apply ↗](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Business-Analytics-Intern---Consumer-Business-Group--CBG-_R01171049) |
 | SCOR | Strategy & Business Intelligence Intern | Charlotte, NC | Internship | Sep 11 | [Apply ↗](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5394) |
