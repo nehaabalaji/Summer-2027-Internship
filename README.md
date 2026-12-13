@@ -5,11 +5,11 @@
 Find a role, click **Apply ↗**, and land on the employer's original application page. No account required.
 
 <!-- JOBS:START -->
-📊 **397** active jobs
-🏢 **237** companies
-🆕 **8** added in the last 24 hours
+📊 **385** active jobs
+🏢 **229** companies
+🆕 **2** added in the last 24 hours
 📁 **8** categories with listings
-🕒 Last updated: **December 12, 2026**
+🕒 Last updated: **December 13, 2026**
 
 ## Categories
 
@@ -29,8 +29,8 @@ _17 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| Lucid Motors | Intern, Supply Chain - Summer 2027 🆕 | Newark, CA | Summer Internship | Dec 9 | [Apply ↗](https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007) |
-| Lucid Motors | Intern, Supply Chain - Summer 2027 🆕 | Phoenix, AZ | Summer Internship | Dec 9 | [Apply ↗](https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007) |
+| Lucid Motors | Intern, Supply Chain - Summer 2027 | Newark, CA | Summer Internship | Dec 9 | [Apply ↗](https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007) |
+| Lucid Motors | Intern, Supply Chain - Summer 2027 | Phoenix, AZ | Summer Internship | Dec 9 | [Apply ↗](https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007) |
 | Lucid Motors | Supply Chain Intern - Business Operations, Summer 2027 | Southfield, MI | Summer Internship | Dec 8 | [Apply ↗](https://lucidmotors.com/careers/search/5290872007?gh_jid=5290872007) |
 | Lucid Motors | Intern, Supply Chain - Summer 2027 | Southfield, MI | Summer Internship | Dec 8 | [Apply ↗](https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007) |
 | Staples | Supply Chain Data & AI Intern | Framingham, MA | Internship | Nov 30 | [Apply ↗](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77704) |
@@ -49,12 +49,11 @@ _17 active listings_
 
 <h2 id="operations">⚙️ Operations</h2>
 
-_29 active listings_
+_28 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| Sanofi | Operational Excellence Digital Analytics Co - op 🆕 | Framingham, MA | Co-op | Dec 9 | [Apply ↗](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1) |
-| Philips | Service Operations Intern | Bedford, MA | Internship | Dec 6 | [Apply ↗](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Service-Operations---Bedford--MA---Summer-2027_596710) |
+| Sanofi | Operational Excellence Digital Analytics Co - op | Framingham, MA | Co-op | Dec 9 | [Apply ↗](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1) |
 | Amazon | Area Manager Intern - Summer 2027 (Colorado), University Recruiting | Loveland, CO | Summer Internship | Nov 25 | [Apply ↗](https://www.amazon.jobs/en/jobs/10614085/area-manager-intern-summer-2027-colorado-university-recruiting) |
 | Plains All American Pipeline | Operations Management System Intern - Digital & AI Innovation | Houston, TX | Internship | Nov 20 | [Apply ↗](https://plains.wd1.myworkdayjobs.com/plains/job/Houston-TX/Intern--Operations-Management-System--Digital---AI-Innovation_R0015266-1) |
 | The Toro Company | CX and Customer Lifetime Value Intern - Operations Analyst | Bloomington, MN | Internship | Nov 13 | [Apply ↗](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/CX-and-Customer-Lifetime-Value---Operations-Analyst---The-Toro-Company_JR17819) |
@@ -85,7 +84,7 @@ _29 active listings_
 
 <h2 id="product-management">💻 Product Management</h2>
 
-_193 active listings_
+_189 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -93,8 +92,8 @@ _193 active listings_
 | Pinterest | Product Manager Intern 2027 (USA) 🆕 | San Francisco, CA | Internship | Dec 11 | [Apply ↗](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) |
 | Zebra Technologies | Product Management Intern - Advanced Data Capture 🆕 | Holtsville, NY | Internship | Dec 10 | [Apply ↗](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648) |
 | UMB | Data Product Management Intern 🆕 | Kansas City, MO | Internship | Dec 10 | [Apply ↗](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) |
-| Smartsheet | Product Management Intern - Vsactual Team 🆕 | Bellevue, WA | Internship | Dec 9 | [Apply ↗](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) |
-| Sallie Mae | College Intern - Product Management - Student Lending 🆕 | Newark, DE | Internship | Dec 9 | [Apply ↗](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743) |
+| Smartsheet | Product Management Intern - Vsactual Team | Bellevue, WA | Internship | Dec 9 | [Apply ↗](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) |
+| Sallie Mae | College Intern - Product Management - Student Lending | Newark, DE | Internship | Dec 9 | [Apply ↗](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743) |
 | RAVE Aerospace | Product Management Intern | Brea, CA | Internship | Dec 8 | [Apply ↗](https://apply.workable.com/raveaerospace/j/3DB5554B06/apply) |
 | NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Santa Clara, CA | Internship | Dec 8 | [Apply ↗](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) |
 | FieldPulse | AI Product Manager Intern | Dallas, TX | Internship | Dec 8 | [Apply ↗](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) |
@@ -136,8 +135,6 @@ _193 active listings_
 | Jewelers Mutual Group | Product Intern | Neenah, WI | Internship | Nov 20 | [Apply ↗](https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=73e636fd-4bf6-45be-9b83-3f5d3a9315ea) |
 | CAS | Product Management Intern | Columbus, OH | Internship | Nov 20 | [Apply ↗](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=446d0048-3a4f-48d6-afd7-7cc59e589336) |
 | Megger | Product Manager Intern | Dallas, TX | Internship | Nov 19 | [Apply ↗](https://megger.wd3.myworkdayjobs.com/MeggerCareers/job/Dallas-United-States/Product-Manager-Intern_JR100870) |
-| Highmark Health | Product Management and Development Intern | Washington, DC | Internship | Nov 19 | [Apply ↗](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159) |
-| Generac | Associate Product Manager | Sussex, WI | Unknown | Nov 19 | [Apply ↗](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Sussex-WI---USA/Associate-Product-Manager_JR18376) |
 | Fiskars Group | Product Management Intern | Middleton, WI | Internship | Nov 19 | [Apply ↗](https://fiskars.wd3.myworkdayjobs.com/FiskarsGroup/job/Middleton/Product-Management-Intern--Summer-2027-_JR-009520) |
 | HUB International | AI Product Analyst Intern | Chicago, IL | Internship | Nov 18 | [Apply ↗](https://hubinternational.wd1.myworkdayjobs.com/hubinternational/job/Chicago-IL/AI-Product-Analyst-Intern_R0039542) |
 | Axos Bank | Product Intern | San Diego, CA | Internship | Nov 18 | [Apply ↗](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Product-Intern_JR5648) |
@@ -217,7 +214,6 @@ _193 active listings_
 | BNY | Product Management Intern | Lake Mary, FL | Internship | Oct 1 | [Apply ↗](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82784) |
 | Rockwell Automation | Product Management Intern - Digital Client | Mequon, WI | Internship | Sep 30 | [Apply ↗](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Digital-Client_R26-7261) |
 | Adobe | MBA Intern - Product Manager | San Jose, CA | Internship | Sep 30 | [Apply ↗](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Product-Manager_R172261) |
-| Altice USA | Mobile Device Product Management Intern | Bethpage, NY | Internship | Sep 29 | [Apply ↗](https://www.optimumcareers.com/job/Bethpage-Intern-Mobile-Device-Product-Management-NY-11714/1434760800/?ats=successfactors) |
 | Acuity | Product Management Technology Intern | Conyers, GA | Internship | Sep 29 | [Apply ↗](https://careers.acuityinc.com/job/Conyers-Intern-Product-Management-Technology-GA-30012/1435075400/?ats=successfactors) |
 | UL Solutions | Product Management Intern | Northbrook, IL | Internship | Sep 28 | [Apply ↗](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10625) |
 | M&T Bank | Management Development Program New Grad - IS Forward Deployed Product Analyst | Wilmington, DE | New Graduate | Sep 28 | [Apply ↗](https://mtb.wd5.myworkdayjobs.com/Campus/job/Wilmington-DE/XMLNAME-2027-Management-Development-Program---IS-Forward-Deployed-Product-Analyst--Wilmington--DE-_R89997) |
@@ -239,7 +235,6 @@ _193 active listings_
 | Lowe's | Digital Product Management Intern | Charlotte, NC | Internship | Sep 14 | [Apply ↗](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Digital-Product-Management---Undergrad-Internship---Summer-2027_JR-02645845) |
 | Intuit | Product Manager Intern | Mountain View, CA | Internship | Sep 14 | [Apply ↗](https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632) |
 | TikTok | Product Manager Intern | San Jose, CA | Internship | Sep 9 | [Apply ↗](https://lifeattiktok.com/search/7649673091993454853) |
-| Robert Bosch Venture Capital | Product Management AI - Tool Intern - 8 months - 40hrs per week | Farmington Hills, MI | Internship | Sep 9 | [Apply ↗](https://jobs.smartrecruiters.com/BoschGroup/744000148575999) |
 | Navy Federal | Summer Associate Internship - Technical Product Analyst | Vienna, VA | Summer Internship | Sep 9 | [Apply ↗](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32305) |
 | RF-SMART | Product Strategy Intern | Jacksonville, FL | Internship | Sep 8 | [Apply ↗](https://job-boards.greenhouse.io/rfsmart/jobs/5409030008) |
 | ID.me | Product Intern | Mountain View, CA | Internship | Sep 8 | [Apply ↗](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003) |
@@ -306,17 +301,15 @@ _3 active listings_
 
 <h2 id="business-analytics">📊 Business Analytics</h2>
 
-_98 active listings_
+_93 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | Atlas Copco Group | Business Intelligence Intern 🆕 | Rock Hill, SC | Internship | Dec 11 | [Apply ↗](https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Business-Intelligence-Intern-Rock-Hill,-SC-Sout/1455207933/?ats=successfactors) |
-| Allianz | Business Analyst Intern 🆕 | Richmond, VA | Internship | Dec 11 | [Apply ↗](https://internal-careers.allianz.com/job/Richmond-Business-Analyst-Intern-VA-23233/1460417033/?ats=successfactors) |
-| Richmond National | Data Intern - IT Department 🆕 | Glen Allen, VA | Internship | Dec 10 | [Apply ↗](https://richmondnationalservices.applytojob.com/apply/J4Hlwr0SLW/IT-Data-Internship) |
 | General Dynamics Information Technology | Data Analytics Associate Internship 🆕 | Chantilly, VA | Internship | Dec 10 | [Apply ↗](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857) |
-| Westinghouse Electric Company | Summer Intern - Reporting & Analytics 🆕 | Cranberry Township, PA | Summer Internship | Dec 9 | [Apply ↗](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors) |
-| Emerson Collective | Data Intern 🆕 | Chicago, IL | Internship | Dec 9 | [Apply ↗](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) |
-| Callaway Golf | Business Data Reporting and Analytics Intern 🆕 | Carlsbad, CA | Internship | Dec 9 | [Apply ↗](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991) |
+| Westinghouse Electric Company | Summer Intern - Reporting & Analytics | Cranberry Township, PA | Summer Internship | Dec 9 | [Apply ↗](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors) |
+| Emerson Collective | Data Intern | Chicago, IL | Internship | Dec 9 | [Apply ↗](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) |
+| Callaway Golf | Business Data Reporting and Analytics Intern | Carlsbad, CA | Internship | Dec 9 | [Apply ↗](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991) |
 | Viking Forest Products | Business Analytics Intern - Trading Operations | Eden Prairie, MN | Internship | Dec 8 | [Apply ↗](https://vikingforestproductsllc.applytojob.com/apply/z4hyxmNCVs/Business-Analytics-Intern) |
 | Keysight Technologies | AI and Business Analytics Intern | Santa Rosa, CA | Internship | Dec 8 | [Apply ↗](https://jobs.keysight.com/jobs/58523?icims=1&lang=en-us) |
 | AeroVironment | Data Analytics and GenAI Intern | Albuquerque, NM | Internship | Dec 7 | [Apply ↗](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515) |
@@ -325,7 +318,6 @@ _98 active listings_
 | GlobalFoundries | Commercial Data & Insights Intern | Austin, TX | Internship | Dec 3 | [Apply ↗](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230) |
 | Blue Cross Blue Shield of Massachusetts | Healthcare Data Analytics & Cost Reporting Intern | Hingham, MA | Internship | Dec 3 | [Apply ↗](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) |
 | Red Bull | Data Analytics & CRM Intern | Harrison, NJ | Internship | Dec 2 | [Apply ↗](https://jobs.smartrecruiters.com/RedBull/744000164823832) |
-| State of Nebraska | Data Intern | Lincoln, NE | Internship | Dec 1 | [Apply ↗](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Data-Internship--Spring-2027-_JR2026-00030841-1) |
 | Shamrock Foods Company | Data Analytics Engineer Intern | Phoenix, AZ | Internship | Dec 1 | [Apply ↗](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) |
 | Grand Canyon Education | K12 Educational Development Intern - Data Analytics Student Worker | Phoenix, AZ | Internship | Dec 1 | [Apply ↗](https://gcu.wd1.myworkdayjobs.com/GCEC/job/AZ-Phoenix/K12-Educational-Development---Data-Analytics-Student-Worker--NFWS-_R000069921-1) |
 | Signet Jewelers | Business Analyst Intern | Akron, OH | Internship | Nov 30 | [Apply ↗](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Business-Analyst-Intern--Remote-_REQ_84702) |
@@ -346,9 +338,7 @@ _98 active listings_
 | Amer Sports | Golf Product Insights and Data Intern | Chicago, IL | Internship | Nov 18 | [Apply ↗](https://careers-wilson.icims.com/jobs/5238/job?mobile=true&needsRedirect=false) |
 | Regeneron Pharmaceuticals | Workplace Strategy & Planning Analytics Intern | Tarrytown, NY | Internship | Nov 16 | [Apply ↗](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154-1) |
 | 3M | Internship - 2027 Undergraduate Business Analytics Intern - Consumer Business Group (CBG) | US, MN | Internship | Nov 14 | [Apply ↗](https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Business-Analytics-Intern---Consumer-Business-Group--CBG-_R01171049) |
-| Stratolaunch | Business Intelligence & Systems Analyst Intern | Mojave, CA | Internship | Nov 12 | [Apply ↗](https://job-boards.greenhouse.io/stratolaunch/jobs/5480612008) |
 | Vizient | Spend Management Insights Intern | Irving, TX | Internship | Nov 10 | [Apply ↗](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Spend-Management-Insights_36212R) |
-| Biodesix | Data Analytics & Business Intelligence Intern | Louisville, CO | Internship | Nov 9 | [Apply ↗](https://www.biodesix.com/careers/current-openings?gh_jid=4485182009) |
 | Samsung | ePro Business & Data Analyst Intern | Plano, TX | Internship | Nov 8 | [Apply ↗](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/ePro-Business---Data-Analyst-Intern_R121996) |
 | Samsung | Business Intelligence & Data Analytics Intern | Plano, TX | Internship | Nov 6 | [Apply ↗](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Business-Intelligence---Data-Analytics-Intern_R121949) |
 | Johns Manville | Business Analytics & Strategy Intern | Denver, CO | Internship | Nov 6 | [Apply ↗](https://jm.wd103.myworkdayjobs.com/External/job/Denver-CO-WHQ/Business-Analytics---Strategy-Intern_R26_2002) |
@@ -440,11 +430,10 @@ _9 active listings_
 
 <h2 id="other">📁 Other</h2>
 
-_38 active listings_
+_36 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| Meta | Embodied AI Intern - Advanced Manufacturing | Seattle, WA | Internship | Dec 7 | [Apply ↗](https://www.metacareers.com/jobs/1788979895518004) |
 | SharkNinja | HR Operations & AI Intern | Needham, MA | Internship | Dec 1 | [Apply ↗](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006) |
 | Vanasse Hangen Brustlin | Entry Level Transportation Safety Analyst | Washington, DC | Entry Level | Nov 23 | [Apply ↗](https://careers2-vhb.icims.com/jobs/6362/job?mobile=true&needsRedirect=false) |
 | National Laboratory of the Rockies | Graduate Student Intern - Commercial Vehicle Logistics and Data Science | Golden, CO | Internship | Nov 23 | [Apply ↗](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Student-Intern--Spring-Semester----Commercial-Vehicle-Logistics-and-Data-Science_R14649) |
@@ -454,7 +443,6 @@ _38 active listings_
 | Toyota Research Institute | Robotics Intern - Prototyping and Robotics Operations | Cambridge, MA | Internship | Nov 18 | [Apply ↗](https://jobs.lever.co/tri/b2bed6be-16bd-48ee-ba71-215307fa2ab8/apply) |
 | Blount Fine Foods | Manufacturing Operations Analytics Intern | Fall River, MA | Internship | Nov 17 | [Apply ↗](https://jobs.jobvite.com/blountfinefoods/job/oBf3Afwd?nl=1&nl=1&fr=false) |
 | Bask Health | Product Operations Intern | Remote | Internship | Nov 11 | [Apply ↗](https://apply.workable.com/bask-health-1/j/69C7B282BF/apply) |
-| Constellation Brands | Digital Manufacturing Technology Intern | Rochester, NY | Internship | Nov 10 | [Apply ↗](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Digital-Manufacturing-Technology_R-41681) |
 | Vizient | Product Operations Internship - Metrics & Reporting | Irving, TX | Internship | Nov 5 | [Apply ↗](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations-Metrics---Reporting_36053R-1) |
 | Vizient | Product Operations Intern | Irving, TX | Internship | Nov 5 | [Apply ↗](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations_36065R) |
 | General Motors | Entry Level Manufacturing Group Leader - Production - Springhill Engine | Spring Hill, TN | Entry Level | Nov 5 | [Apply ↗](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Spring-Hill-Tennessee-United-States-of-America/Entry-Level-Manufacturing-Group-Leader---Production---Springhill-Engine_JR-202623699) |
