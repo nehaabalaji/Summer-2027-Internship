@@ -521,10 +521,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": true,
+    "active": false,
     "last_verified": "2026-12-16",
     "needs_review": false,
-    "consecutive_misses": 1,
+    "consecutive_misses": 2,
     "seed": false
   },
   {
@@ -7616,10 +7616,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": true,
+    "active": false,
     "last_verified": "2026-12-16",
     "needs_review": false,
-    "consecutive_misses": 1,
+    "consecutive_misses": 2,
     "seed": false
   },
   {
@@ -15107,10 +15107,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": true,
+    "active": false,
     "last_verified": "2026-12-16",
     "needs_review": false,
-    "consecutive_misses": 1,
+    "consecutive_misses": 2,
     "seed": false
   },
   {
@@ -15869,7 +15869,7 @@
     "active": true,
     "last_verified": "2026-12-16",
     "needs_review": false,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
@@ -28112,7 +28112,7 @@
     "active": true,
     "last_verified": "2026-12-16",
     "needs_review": false,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
@@ -30884,7 +30884,7 @@
     "active": true,
     "last_verified": "2026-12-16",
     "needs_review": true,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
@@ -32993,10 +32993,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-16",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -33026,10 +33026,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": false,
-    "last_verified": "2026-12-03",
+    "active": true,
+    "last_verified": "2026-12-16",
     "needs_review": false,
-    "consecutive_misses": 2,
+    "consecutive_misses": 0,
     "seed": false
   },
   {
@@ -33524,7 +33524,7 @@
     "active": true,
     "last_verified": "2026-12-16",
     "needs_review": false,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
@@ -34016,10 +34016,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": true,
+    "active": false,
     "last_verified": "2026-12-16",
     "needs_review": false,
-    "consecutive_misses": 1,
+    "consecutive_misses": 2,
     "seed": false
   },
   {
@@ -35006,10 +35006,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": true,
+    "active": false,
     "last_verified": "2026-12-16",
     "needs_review": false,
-    "consecutive_misses": 1,
+    "consecutive_misses": 2,
     "seed": false
   },
   {
@@ -35339,7 +35339,7 @@
     "active": true,
     "last_verified": "2026-12-16",
     "needs_review": false,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
@@ -35636,7 +35636,7 @@
     "active": true,
     "last_verified": "2026-12-16",
     "needs_review": false,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
@@ -35768,7 +35768,7 @@
     "active": true,
     "last_verified": "2026-12-16",
     "needs_review": false,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
@@ -36057,6 +36057,72 @@
     "source": "SimplifyJobs GitHub (Summer Internships)",
     "source_key": "simplify_summer",
     "source_job_id": "8e0effa3-9d05-4f35-90c2-915a0ec52fe7",
+    "description": "Product",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "sponsorship": "Unknown",
+    "active": true,
+    "last_verified": "2026-12-16",
+    "needs_review": false,
+    "consecutive_misses": 0,
+    "seed": false
+  },
+  {
+    "id": "ulteig-9c31e718-abfb-4e7f-9e46-bc6ab62ae0a4",
+    "company": "Ulteig",
+    "company_logo": "",
+    "title": "Product Management Intern",
+    "normalized_title": "product management intern",
+    "location": "San Diego, CA",
+    "city": "San Diego",
+    "state": "CA",
+    "country": "United States",
+    "category": "Product Management",
+    "subcategory": "product management",
+    "category_confidence": 1.0,
+    "job_type": "Internship",
+    "work_arrangement": "Unknown",
+    "date_posted": "2026-12-16",
+    "date_discovered": "2026-12-16",
+    "application_url": "https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=5aa5cd49-3acd-4fe4-9cf5-97ff4c0ea4b9",
+    "source_url": "https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=5aa5cd49-3acd-4fe4-9cf5-97ff4c0ea4b9",
+    "source": "SimplifyJobs GitHub (Summer Internships)",
+    "source_key": "simplify_summer",
+    "source_job_id": "9c31e718-abfb-4e7f-9e46-bc6ab62ae0a4",
+    "description": "Product",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "sponsorship": "Unknown",
+    "active": true,
+    "last_verified": "2026-12-16",
+    "needs_review": false,
+    "consecutive_misses": 0,
+    "seed": false
+  },
+  {
+    "id": "anduril-3d25e867-47fb-4610-b42d-e42a1e2a24ab",
+    "company": "Anduril",
+    "company_logo": "",
+    "title": "Product Manager New Grad",
+    "normalized_title": "product manager new grad",
+    "location": "Washington, DC",
+    "city": "Washington",
+    "state": "DC",
+    "country": "United States",
+    "category": "Product Management",
+    "subcategory": "product manager",
+    "category_confidence": 1.0,
+    "job_type": "New Graduate",
+    "work_arrangement": "Unknown",
+    "date_posted": "2026-12-16",
+    "date_discovered": "2026-12-16",
+    "application_url": "https://boards.greenhouse.io/andurilindustries/jobs/5277788007",
+    "source_url": "https://boards.greenhouse.io/andurilindustries/jobs/5277788007",
+    "source": "SimplifyJobs GitHub (New Grad)",
+    "source_key": "simplify_newgrad",
+    "source_job_id": "3d25e867-47fb-4610-b42d-e42a1e2a24ab",
     "description": "Product",
     "salary_min": null,
     "salary_max": null,
