@@ -5,9 +5,9 @@
 Find a role, click **Apply ↗**, and land on the employer's original application page. No account required.
 
 <!-- JOBS:START -->
-📊 **378** active jobs
-🏢 **221** companies
-🆕 **14** added in the last 24 hours
+📊 **381** active jobs
+🏢 **223** companies
+🆕 **16** added in the last 24 hours
 📁 **8** categories with listings
 🕒 Last updated: **December 18, 2026**
 
@@ -49,7 +49,7 @@ _17 active listings_
 
 <h2 id="operations">⚙️ Operations</h2>
 
-_26 active listings_
+_27 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -78,14 +78,16 @@ _26 active listings_
 | Amazon | Area Manager Intern - Summer 2027 (MO, OH, KY) | Akron, OH | Summer Internship | Aug 5 | [Apply ↗](https://www.amazon.jobs/en/jobs/10493329/area-manager-intern-summer-2027-mo-oh-ky) |
 | Amazon | Area Manager Intern - Summer 2027 (AL, FL, GA, NC, SC), University Recruiting | Atlanta, GA | Summer Internship | Aug 5 | [Apply ↗](https://www.amazon.jobs/en/jobs/10493095/area-manager-intern-summer-2027-al-fl-ga-nc-sc-university-recruiting) |
 | Amazon | Pathways Operations Manager Intern - Summer 2027 (Nationwide Opportunities) | Seattle, WA | Summer Internship | Aug 3 | [Apply ↗](https://www.amazon.jobs/en/jobs/10491075/pathways-operations-manager-intern-summer-2027-nationwide-opportunities) |
-| Zoox | Process Improvement Intern [Summer 2027] | Foster City, CA | Summer Internship | — | [Apply ↗](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f) |
+| Zoox | Process Improvement Intern Automation [Summer 2027] | Foster City, CA | Summer Internship | — | [Apply ↗](https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f) |
+| Zoox | Process Improvement Intern [Summer 2027] | Foster City, CA | Summer Internship | — | [Apply ↗](https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852) |
 
 <h2 id="product-management">💻 Product Management</h2>
 
-_192 active listings_
+_193 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| Rubrik | Product Management Intern - MBA 🆕 | Palo Alto, CA | Internship | Dec 18 | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) |
 | Roblox | Analytics Data Product Intern 🆕 | San Mateo, CA | Internship | Dec 18 | [Apply ↗](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
 | State Street | Product Intern - Data Intelligence 🆕 | Boston, MA | Internship | Dec 17 | [Apply ↗](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) |
 | SciPlay | Associate Product Manager 🆕 | Austin, TX | Unknown | Dec 17 | [Apply ↗](https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871) |
@@ -302,10 +304,11 @@ _3 active listings_
 
 <h2 id="business-analytics">📊 Business Analytics</h2>
 
-_84 active listings_
+_85 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| MillerKnoll | Product Data Intern 🆕 | Holland, MI | Internship | Dec 18 | [Apply ↗](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) |
 | Whisker | Consumer Insights Intern 🆕 | Auburn Hills, MI | Internship | Dec 17 | [Apply ↗](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
 | Red Bull | Data Analytics & CRM Intern - Data Analytics & CRM 🆕 | Harrison, NJ | Internship | Dec 16 | [Apply ↗](https://jobs.smartrecruiters.com/RedBull/744000167524309) |
 | Corcept Therapeutics | Data Science & Engineering Intern - Market Planning & Operations 🆕 | Redwood City, CA | Internship | Dec 15 | [Apply ↗](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) |
