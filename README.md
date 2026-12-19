@@ -5,8 +5,8 @@
 Find a role, click **Apply ↗**, and land on the employer's original application page. No account required.
 
 <!-- JOBS:START -->
-📊 **377** active jobs
-🏢 **222** companies
+📊 **376** active jobs
+🏢 **221** companies
 🆕 **12** added in the last 24 hours
 📁 **8** categories with listings
 🕒 Last updated: **December 19, 2026**
@@ -300,12 +300,11 @@ _3 active listings_
 
 <h2 id="business-analytics">📊 Business Analytics</h2>
 
-_85 active listings_
+_84 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | MillerKnoll | Product Data Intern 🆕 | Holland, MI | Internship | Dec 18 | [Apply ↗](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) |
-| American Family Insurance Group | Enterprise Data Intern - Enablement, Service & Support | Madison, WI | Internship | Dec 18 | [Apply ↗](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39527-1) |
 | Whisker | Consumer Insights Intern 🆕 | Auburn Hills, MI | Internship | Dec 17 | [Apply ↗](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
 | Red Bull | Data Analytics & CRM Intern - Data Analytics & CRM 🆕 | Harrison, NJ | Internship | Dec 16 | [Apply ↗](https://jobs.smartrecruiters.com/RedBull/744000167524309) |
 | Corcept Therapeutics | Data Science & Engineering Intern - Market Planning & Operations | Redwood City, CA | Internship | Dec 15 | [Apply ↗](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) |
