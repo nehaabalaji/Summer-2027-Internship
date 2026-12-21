@@ -7,9 +7,9 @@ Find a role, click **Apply ↗**, and land on the employer's original applicatio
 <!-- JOBS:START -->
 📊 **376** active jobs
 🏢 **221** companies
-🆕 **5** added in the last 24 hours
+🆕 **0** added in the last 24 hours
 📁 **8** categories with listings
-🕒 Last updated: **December 20, 2026**
+🕒 Last updated: **December 21, 2026**
 
 ## Categories
 
@@ -87,14 +87,14 @@ _190 active listings_
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | Santander | Digital Product Management & Transformation Intern 🆕 | Miami, FL | Internship | Dec 18 | [Apply ↗](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) |
-| Rubrik | Product Management Intern - MBA 🆕 | Palo Alto, CA | Internship | Dec 18 | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) |
+| Rubrik | Product Management Intern - MBA | Palo Alto, CA | Internship | Dec 18 | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) |
 | Rubrik | Product Management Intern - Identity Resilience 🆕 | Palo Alto, CA | Internship | Dec 18 | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
-| Roblox | Analytics Data Product Intern 🆕 | San Mateo, CA | Internship | Dec 18 | [Apply ↗](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
+| Roblox | Analytics Data Product Intern | San Mateo, CA | Internship | Dec 18 | [Apply ↗](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
 | OpusClip | Product Manager Intern 🆕 | Mountain View, CA | Internship | Dec 18 | [Apply ↗](https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939/application?embed=true) |
 | State Street | Product Intern - Data Intelligence | Boston, MA | Internship | Dec 17 | [Apply ↗](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) |
 | SciPlay | Associate Product Manager | Austin, TX | Unknown | Dec 17 | [Apply ↗](https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871) |
-| FieldPulse | Associate Product Manager 🆕 | Dallas, TX | Unknown | Dec 17 | [Apply ↗](https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42) |
-| 3M | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG 🆕 | Maplewood, MN | Internship | Dec 17 | [Apply ↗](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) |
+| FieldPulse | Associate Product Manager | Dallas, TX | Unknown | Dec 17 | [Apply ↗](https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42) |
+| 3M | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN | Internship | Dec 17 | [Apply ↗](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) |
 | Ulteig | Product Management Intern | San Diego, CA | Internship | Dec 16 | [Apply ↗](https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=5aa5cd49-3acd-4fe4-9cf5-97ff4c0ea4b9) |
 | Anduril | Product Manager New Grad | Washington, DC | New Graduate | Dec 16 | [Apply ↗](https://boards.greenhouse.io/andurilindustries/jobs/5277788007) |
 | Samsung | Product Management Intern | Plano, TX | Internship | Dec 15 | [Apply ↗](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) |
@@ -110,7 +110,7 @@ _190 active listings_
 | Smartsheet | Product Management Intern - Vsactual Team | Bellevue, WA | Internship | Dec 9 | [Apply ↗](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) |
 | Seaman Corporation | Product Management & Pricing Intern | Wooster, OH | Internship | Dec 9 | [Apply ↗](https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4207) |
 | Sallie Mae | College Intern - Product Management - Student Lending | Newark, DE | Internship | Dec 9 | [Apply ↗](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743) |
-| Ria Money Transfer | Associate Product Manager - Omnichannel 🆕 | Denver, CO | Unknown | Dec 8 | [Apply ↗](https://jobs.ashbyhq.com/ria-money-transfer/ceebcfd5-cac9-4662-b63a-76f94c4633cc/application?embed=true) |
+| Ria Money Transfer | Associate Product Manager - Omnichannel | Denver, CO | Unknown | Dec 8 | [Apply ↗](https://jobs.ashbyhq.com/ria-money-transfer/ceebcfd5-cac9-4662-b63a-76f94c4633cc/application?embed=true) |
 | RAVE Aerospace | Product Management Intern | Brea, CA | Internship | Dec 8 | [Apply ↗](https://apply.workable.com/raveaerospace/j/3DB5554B06/apply) |
 | NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Santa Clara, CA | Internship | Dec 8 | [Apply ↗](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) |
 | FieldPulse | AI Product Manager Intern | Dallas, TX | Internship | Dec 8 | [Apply ↗](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) |
@@ -304,8 +304,8 @@ _84 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| MillerKnoll | Product Data Intern 🆕 | Holland, MI | Internship | Dec 18 | [Apply ↗](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) |
-| Whisker | Consumer Insights Intern 🆕 | Auburn Hills, MI | Internship | Dec 17 | [Apply ↗](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
+| MillerKnoll | Product Data Intern | Holland, MI | Internship | Dec 18 | [Apply ↗](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) |
+| Whisker | Consumer Insights Intern | Auburn Hills, MI | Internship | Dec 17 | [Apply ↗](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
 | Red Bull | Data Analytics & CRM Intern - Data Analytics & CRM | Harrison, NJ | Internship | Dec 16 | [Apply ↗](https://jobs.smartrecruiters.com/RedBull/744000167524309) |
 | Corcept Therapeutics | Data Science & Engineering Intern - Market Planning & Operations | Redwood City, CA | Internship | Dec 15 | [Apply ↗](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) |
 | Commonwealth of Massachusetts | GIS Data Analyst Co - op | Boston, MA | Co-op | Dec 14 | [Apply ↗](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TQ) |
