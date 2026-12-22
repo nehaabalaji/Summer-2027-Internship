@@ -7,7 +7,7 @@ Find a role, click **Apply ↗**, and land on the employer's original applicatio
 <!-- JOBS:START -->
 📊 **379** active jobs
 🏢 **223** companies
-🆕 **9** added in the last 24 hours
+🆕 **10** added in the last 24 hours
 📁 **8** categories with listings
 🕒 Last updated: **December 22, 2026**
 
@@ -308,7 +308,6 @@ _84 active listings_
 | --- | --- | --- | --- | --- | --- |
 | Rolls-Royce Motorcars | Quality & Data Analytics Co - op 🆕 | Spartanburg, SC | Co-op | Dec 22 | [Apply ↗](https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors) |
 | Henry Ford Health | College Intern Data Analytics 🆕 | Troy, MI | Internship | Dec 21 | [Apply ↗](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686) |
-| General Dynamics Information Technology | Data Analytics Associate Intern | Falls Church, VA | Internship | Dec 21 | [Apply ↗](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1) |
 | Acuity | Data & Business Analyst Intern 🆕 | Atlanta, GA | Internship | Dec 21 | [Apply ↗](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) |
 | MillerKnoll | Product Data Intern | Holland, MI | Internship | Dec 18 | [Apply ↗](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) |
 | Whisker | Consumer Insights Intern | Auburn Hills, MI | Internship | Dec 17 | [Apply ↗](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) |
@@ -328,6 +327,7 @@ _84 active listings_
 | Shamrock Foods Company | Data Analytics Engineer Intern | Phoenix, AZ | Internship | Dec 1 | [Apply ↗](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) |
 | Grand Canyon Education | K12 Educational Development Intern - Data Analytics Student Worker | Phoenix, AZ | Internship | Dec 1 | [Apply ↗](https://gcu.wd1.myworkdayjobs.com/GCEC/job/AZ-Phoenix/K12-Educational-Development---Data-Analytics-Student-Worker--NFWS-_R000069921-1) |
 | Bank of Montreal | Regulatory Data Analyst Co - op Intern | Chicago, IL | Co-op | Nov 30 | [Apply ↗](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860) |
+| Wawa | Business Insights and Analytics Intern 🆕 | Media, PA | Internship | Nov 28 | [Apply ↗](https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357) |
 | Lifeway | Summer Internship - Business Intelligence | Remote | Summer Internship | Nov 23 | [Apply ↗](https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false) |
 | Culver's | Business Analytics Intern | Prairie du Sac, WI | Internship | Nov 23 | [Apply ↗](https://recruiting2.ultipro.com/CUL1004CULFS/JobBoard/e532cf53-c07c-4c3b-ba54-03feb99aa4f3/OpportunityDetail?opportunityId=737547cd-aea2-4209-b596-9be908de7f79) |
 | Southern Mississippi Trading | AI and Business Analytics Intern | Waynesboro, MS | Internship | Nov 20 | [Apply ↗](https://southernmississippitradingllc.applytojob.com/apply/jIkpJ1ZhDo/AI-Business-Analytics-Intern) |
