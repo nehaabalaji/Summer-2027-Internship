@@ -5,11 +5,11 @@
 Find a role, click **Apply ↗**, and land on the employer's original application page. No account required.
 
 <!-- JOBS:START -->
-📊 **381** active jobs
-🏢 **225** companies
-🆕 **12** added in the last 24 hours
+📊 **380** active jobs
+🏢 **226** companies
+🆕 **8** added in the last 24 hours
 📁 **8** categories with listings
-🕒 Last updated: **December 22, 2026**
+🕒 Last updated: **December 23, 2026**
 
 ## Categories
 
@@ -49,10 +49,11 @@ _17 active listings_
 
 <h2 id="operations">⚙️ Operations</h2>
 
-_27 active listings_
+_28 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| Crane Co. | Operations Analyst Intern 🆕 | Lynnwood, WA | Internship | Dec 22 | [Apply ↗](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198) |
 | Western Midstream | Operations Intern 🆕 | Longmont, CO | Internship | Dec 21 | [Apply ↗](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) |
 | Revolution Medicines | R&D Information Operations Intern - Research Informatics | Redwood City, CA | Internship | Dec 19 | [Apply ↗](https://www.revmed.com/careers-list/?gh_jid=8238215003) |
 | Major League Baseball | Baseball Operations Intern - Development & Analysis | Cleveland, OH | Internship | Dec 15 | [Apply ↗](https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002) |
@@ -83,7 +84,7 @@ _27 active listings_
 
 <h2 id="product-management">💻 Product Management</h2>
 
-_192 active listings_
+_190 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -260,7 +261,6 @@ _192 active listings_
 | TikTok | Product Manager Intern - Scaled Growth | San Jose, CA | Internship | Aug 14 | [Apply ↗](https://lifeattiktok.com/search/7673559305519794437) |
 | TikTok | Product Manager Intern - Content and Services | San Jose, CA | Internship | Aug 14 | [Apply ↗](https://lifeattiktok.com/search/7673337777708550405) |
 | Vertiv | Product Management Intern - MBA - Power Solutions & Distribution | Delaware, OH | Internship | Aug 12 | [Apply ↗](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278959) |
-| Vertiv | Product Management Intern | Delaware, OH | Internship | Aug 12 | [Apply ↗](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278958) |
 | Vertiv | IT Systems Product Management Intern - Summer 2027 | Westerville, OH | Summer Internship | Aug 12 | [Apply ↗](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279239) |
 | TikTok | Product Manager Intern - Signal and Identity Product | San Jose, CA | Internship | Aug 12 | [Apply ↗](https://lifeattiktok.com/search/7672554809555192117) |
 | TikTok | Product Manager Intern - Commerce Ads | San Jose, CA | Internship | Aug 12 | [Apply ↗](https://lifeattiktok.com/search/7672557943224961333) |
@@ -268,7 +268,6 @@ _192 active listings_
 | TikTok | Product Manager Intern - Ads Interface and Platform | Seattle, WA | Internship | Aug 12 | [Apply ↗](https://lifeattiktok.com/search/7672569081632229685) |
 | TikTok | AI Safety Evaluation & Governance Product Manager Intern - Multiple Teams | San Jose, CA | Internship | Aug 11 | [Apply ↗](https://lifeattiktok.com/search/7670529537944766773) |
 | Red Ventures | Associate Product Manager - AI | Charlotte, NC | Unknown | Aug 11 | [Apply ↗](https://www.redventures.com/careers/positions/open?gh_jid=8092530) |
-| OpusClip | AI Product Management Intern | Mountain View, CA | Internship | Aug 11 | [Apply ↗](https://jobs.ashbyhq.com/opusclip/501d374d-7d4f-4889-bc53-0a1fd16253ea/application?embed=true) |
 | LPL Financial Holdings | Product Management New Grad - Product | Austin, TX | New Graduate | Aug 10 | [Apply ↗](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Product_R-052468-1) |
 | LPL Financial Holdings | Product Intern - Product | Austin, TX | Internship | Aug 10 | [Apply ↗](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918) |
 | TikTok | AI Agent Product Manager Intern - Product Infrastructure - Customer Service Platform | San Jose, CA | Internship | Aug 7 | [Apply ↗](https://lifeattiktok.com/search/7670010726514493749) |
@@ -304,7 +303,7 @@ _4 active listings_
 
 <h2 id="business-analytics">📊 Business Analytics</h2>
 
-_84 active listings_
+_83 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -352,7 +351,6 @@ _84 active listings_
 | Divergent Technologies | Business Intelligence Intern | Torrance, CA | Internship | Oct 30 | [Apply ↗](https://job-boards.greenhouse.io/divergent/jobs/5393519008) |
 | Commonwealth of Massachusetts | HR Business Intelligence Co - op | Boston, MA | Co-op | Oct 30 | [Apply ↗](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260006KL) |
 | Valmont | Operations Data Analyst Intern | Valley, NE | Internship | Oct 26 | [Apply ↗](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Valley-NE/Operations-Data-Analyst-Intern_R29224) |
-| Pattern | Revenue Operations Data Analyst Intern | Lehi, UT | Internship | Oct 26 | [Apply ↗](https://jobs.lever.co/pattern/84c10630-d414-4ad6-a195-05b0691fa97a/apply) |
 | Federal Home Loan Bank of Indianapolis | Business Intelligence Intern | Indianapolis, IN | Internship | Oct 26 | [Apply ↗](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Business-Intelligence-Intern_R637) |
 | Legend Biotech | Data Intern | Bridgewater, NJ | Internship | Oct 19 | [Apply ↗](https://job-boards.greenhouse.io/legendcareers/jobs/4745118005) |
 | DoorDash USA | Operations Research Intern (PhD), Summer 2027 | Sunnyvale, CA | Summer Internship | Oct 19 | [Apply ↗](https://job-boards.greenhouse.io/doordashusa/jobs/8273965) |
@@ -395,10 +393,11 @@ _84 active listings_
 
 <h2 id="project--program-management">📋 Project & Program Management</h2>
 
-_7 active listings_
+_8 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| Synopsys | Agentic AI for Digital Implementation Intern 🆕 | Sunnyvale, CA | Internship | Dec 22 | [Apply ↗](https://synopsys.avature.net/careers/JobDetail/20153) |
 | General Motors | 2027 Summer Intern - Program Management, GM Defense , | Warren, MI | Summer Internship | Nov 30 | [Apply ↗](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Program-Management--GM-Defense--_JR-202622043) |
 | Applied Materials | Data Intelligence - Technical Program Manager Intern | Santa Clara, CA | Internship | Nov 2 | [Apply ↗](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Intelligence-Technical-Program-Management-Intern--Master-s--Santa-Clara--CA-_R2627705) |
 | Hive Financial Systems | Product & Program Management Intern | Atlanta, GA | Internship | Oct 26 | [Apply ↗](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274970007) |
