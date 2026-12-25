@@ -5,9 +5,9 @@
 Find a role, click **Apply ↗**, and land on the employer's original application page. No account required.
 
 <!-- JOBS:START -->
-📊 **379** active jobs
-🏢 **227** companies
-🆕 **6** added in the last 24 hours
+📊 **380** active jobs
+🏢 **228** companies
+🆕 **7** added in the last 24 hours
 📁 **8** categories with listings
 🕒 Last updated: **December 25, 2026**
 
@@ -304,10 +304,11 @@ _4 active listings_
 
 <h2 id="business-analytics">📊 Business Analytics</h2>
 
-_81 active listings_
+_82 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| Metropolitan Family Services | Business Intelligence Intern - Information Systems Department 🆕 | Chicago, IL | Internship | Dec 25 | [Apply ↗](https://recruiting.ultipro.com/met1011metrf/JobBoard/15c3e95c-3b21-790a-16f3-df13fbde06e5/OpportunityDetail?opportunityId=c935c3b9-179e-42a6-9e16-b724b4329981) |
 | United Mailing Services | Entry - Level Data Analyst 🆕 | Brookfield, WI | Entry Level | Dec 24 | [Apply ↗](https://unitedmailingservices.bamboohr.com/careers/48/) |
 | Honda | Information Technology - Data Analytics Co - op Intern 🆕 | Alpharetta, GA | Co-op | Dec 23 | [Apply ↗](https://careers.honda.com/us/en/job/13758) |
 | Rolls-Royce Motorcars | Quality & Data Analytics Co - op | Spartanburg, SC | Co-op | Dec 22 | [Apply ↗](https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors) |
