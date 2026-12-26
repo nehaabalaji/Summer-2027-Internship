@@ -5,9 +5,9 @@
 Find a role, click **Apply ↗**, and land on the employer's original application page. No account required.
 
 <!-- JOBS:START -->
-📊 **417** active jobs
-🏢 **259** companies
-🆕 **41** added in the last 24 hours
+📊 **426** active jobs
+🏢 **266** companies
+🆕 **50** added in the last 24 hours
 📁 **8** categories with listings
 🕒 Last updated: **December 26, 2026**
 
@@ -86,12 +86,14 @@ _30 active listings_
 
 <h2 id="product-management">💻 Product Management</h2>
 
-_208 active listings_
+_211 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | St. Louis CITY SC | Product Management Intern 🆕 | St. Louis, MO | Internship | Dec 26 | [Apply ↗](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839fa2397dff01a275d5a9306ad6) |
+| Identity Digital | Associate Product Manager 🆕 | Denver, CO | Unknown | Dec 26 | [Apply ↗](https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply) |
 | Boats Group | Product Manager Intern 🆕 | Miami, FL | Internship | Dec 26 | [Apply ↗](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af) |
+| American Society of Anesthesiologists | Quality Summer Intern - Product Management 🆕 | Schaumburg, IL | Summer Internship | Dec 26 | [Apply ↗](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf) |
 | LG Energy Solution Vertech | Product Management Co - op 🆕 | Westborough, MA | Co-op | Dec 25 | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856277462_1&requisitionId=9201856277462_1) |
 | LG Energy Solution Vertech | Product Analyst Co - op 🆕 | Westborough, MA | Co-op | Dec 25 | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856284397_1&requisitionId=9201856284397_1) |
 | IBM | Product Manager Intern 🆕 | Austin, TX | Internship | Dec 25 | [Apply ↗](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509) |
@@ -123,6 +125,7 @@ _208 active listings_
 | Samsung | Product Management Intern | Plano, TX | Internship | Dec 15 | [Apply ↗](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) |
 | QTS | Associate Product Owner Intern | Duluth, GA | Internship | Dec 15 | [Apply ↗](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713) |
 | NVIDIA | Industrial Automation and Simulation Intern - Omniverse Product Management | Santa Clara, CA | Internship | Dec 15 | [Apply ↗](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) |
+| InterMetro Industries | Product Management Intern 🆕 | Wilkes-Barre, PA | Internship | Dec 15 | [Apply ↗](https://www.paycomonline.net/v4/ats/web.php/portal/e1ea9276fe3a682dd15cd3d2402b9e5e/jobs/281173) |
 | GE Vernova | Product Management Leadership Program Intern | Schenectady, NY | Internship | Dec 15 | [Apply ↗](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) |
 | Carnival Corporation | Ecommerce Product Intern | Fort Lauderdale, FL | Internship | Dec 15 | [Apply ↗](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) |
 | Akamai Technologies | Product Management Intern | Remote | Internship | Dec 15 | [Apply ↗](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) |
@@ -287,11 +290,8 @@ _208 active listings_
 | TikTok | Product Manager Intern - Ads Interface and Platform | San Jose, CA | Internship | Aug 12 | [Apply ↗](https://lifeattiktok.com/search/7672562486917286149) |
 | TikTok | Product Manager Intern - Ads Interface and Platform | Seattle, WA | Internship | Aug 12 | [Apply ↗](https://lifeattiktok.com/search/7672569081632229685) |
 | TikTok | AI Safety Evaluation & Governance Product Manager Intern - Multiple Teams | San Jose, CA | Internship | Aug 11 | [Apply ↗](https://lifeattiktok.com/search/7670529537944766773) |
-| Red Ventures | Associate Product Manager - AI | Charlotte, NC | Unknown | Aug 11 | [Apply ↗](https://www.redventures.com/careers/positions/open?gh_jid=8092530) |
-| LPL Financial Holdings | Product Management New Grad - Product | Austin, TX | New Graduate | Aug 10 | [Apply ↗](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Product_R-052468-1) |
-| LPL Financial Holdings | Product Intern - Product | Austin, TX | Internship | Aug 10 | [Apply ↗](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918) |
 
-_Showing the 200 newest listings. 8 more are stored in `data/jobs.json`._
+_Showing the 200 newest listings. 11 more are stored in `data/jobs.json`._
 
 <h2 id="procurement--sourcing">🛒 Procurement & Sourcing</h2>
 
@@ -317,14 +317,20 @@ _4 active listings_
 
 <h2 id="business-analytics">📊 Business Analytics</h2>
 
-_94 active listings_
+_101 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | Mativ Holdings | Data Science and Business Analytics Intern 🆕 | Alpharetta, GA | Internship | Dec 26 | [Apply ↗](https://careers.mativ.com/job/Alpharetta-Data-Science-and-Business-Analytics-Intern-GA-30009/1444573400/?ats=successfactors) |
+| Henkel | R&D Consumer Technology & Insights Intern - Summer 2027 🆕 | Darien, CT | Summer Internship | Dec 26 | [Apply ↗](https://henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel) |
+| Henkel | Business Analytics Intern 🆕 | Culver City, CA | Internship | Dec 26 | [Apply ↗](https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel) |
 | EssilorLuxottica | Business Transformation & Analytics Intern 🆕 | Mason, OH | Internship | Dec 26 | [Apply ↗](https://careers.essilorluxottica.com/job/Mason-EyeMed-Business-Transformation-&-Analytics-Summer-2027-Intern-OH-45040/1460337833/?ats=successfactors) |
+| Elmington | Data Analytics Intern - Business Intelligence 🆕 | Nashville, TN | Internship | Dec 26 | [Apply ↗](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9) |
 | Dallas Mavericks | Business Analytics Intern 🆕 | Dallas, TX | Internship | Dec 26 | [Apply ↗](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37) |
 | CRH | Business Intelligence Data Analytics Intern 🆕 | Atlanta, GA | Internship | Dec 26 | [Apply ↗](https://jobs.crh.com/job/Atlanta-Business-Intelligence-Data-Analytics-Intern-GA-30328/1468422333/?ats=successfactors) |
+| Allen Institute | ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health 🆕 | Seattle, WA | Internship | Dec 26 | [Apply ↗](https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply) |
+| Air Transport Services Group | Data Analytics AI Intern 🆕 | Wilmington, OH | Internship | Dec 26 | [Apply ↗](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685) |
+| Air Transport Services Group | ATG Intern Enterprise Data Analytics 🆕 | Wilmington, OH | Internship | Dec 26 | [Apply ↗](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=0598548c-a614-4b32-befe-a6f60d726f65) |
 | Stellantis | Planning Student Program Intern - Data Analytics 🆕 | Auburn Hills, MI | Internship | Dec 25 | [Apply ↗](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300) |
 | PennEngineering | AI & Data Intern 🆕 | Danboro, PA | Internship | Dec 25 | [Apply ↗](https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406) |
 | Metropolitan Family Services | Business Intelligence Intern - Information Systems Department 🆕 | Chicago, IL | Internship | Dec 25 | [Apply ↗](https://recruiting.ultipro.com/met1011metrf/JobBoard/15c3e95c-3b21-790a-16f3-df13fbde06e5/OpportunityDetail?opportunityId=c935c3b9-179e-42a6-9e16-b724b4329981) |
@@ -350,6 +356,7 @@ _94 active listings_
 | Vanderbilt Mortgage and Finance | Business Analytics Intern 🆕 | Maryville, TN | Internship | Dec 4 | [Apply ↗](https://claytonhomes.wd1.myworkdayjobs.com/Vanderbilt/job/Maryville-TN/Business-Analytics-Internship_JR136450) |
 | Marmon Holdings | Data Science and Business Analytics Intern | Manchester, NH | Internship | Dec 4 | [Apply ↗](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Manchester-NH/Data-Science-and-Business-Analytics-Intern_JR0000047415) |
 | IMG Academy | Research and Insights Intern - Summer 2027 🆕 | Bradenton, FL | Summer Internship | Dec 4 | [Apply ↗](https://jobs.dayforcehcm.com/en-US/imgacademy/imgacademycorporatecareers/jobs/10799) |
+| State of Iowa | Data Analytics and Visualization Intern 🆕 | Des Moines, IA | Internship | Dec 2 | [Apply ↗](https://www.governmentjobs.com/careers/iowa/jobs/5567242-0) |
 | Shamrock Foods Company | Data Analytics Engineer Intern | Phoenix, AZ | Internship | Dec 1 | [Apply ↗](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) |
 | Bank of Montreal | Regulatory Data Analyst Co - op Intern | Chicago, IL | Co-op | Nov 30 | [Apply ↗](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860) |
 | Wawa | Business Insights and Analytics Intern | Media, PA | Internship | Nov 28 | [Apply ↗](https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357) |
@@ -452,14 +459,13 @@ _11 active listings_
 
 <h2 id="other">📁 Other</h2>
 
-_40 active listings_
+_39 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | SPX Technologies | Procurement Analytics Intern 🆕 | Elk Grove Village, IL | Internship | Dec 26 | [Apply ↗](https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors) |
 | MIT Lincoln Laboratory | Summer Research Program Intern - Transportation Safety and Resilience Group 🆕 | Lexington, MA | Summer Internship | Dec 26 | [Apply ↗](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600/?ats=successfactors) |
 | Hubbell | Operations Intern - SAP Data Analytics 🆕 | St. Louis, MO | Internship | Dec 26 | [Apply ↗](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-SAP-Data-Analytics-MO-63146/1421642600/?ats=successfactors) |
-| Robertson, Anschutz, Schneid, Crane & Partners | Entry Level Operations Support 🆕 | Westbury, NY | Entry Level | Dec 25 | [Apply ↗](https://ats.rippling.com/raslegalgroup/jobs/4a31e9e5-93fa-41aa-831d-07a188939df0) |
 | Henry Ford Health | Product Operations Intern - Government Products | Remote | Internship | Dec 21 | [Apply ↗](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) |
 | Novonesis | Student Worker Intern - Data Pipeline Operations 🆕 | Franklinton, NC | Internship | Dec 18 | [Apply ↗](https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers/job/Franklinton/Student-Worker---Data-Pipeline-Operations_JR114212) |
 | Kontoor Brands | Data Science Intern - Demand Planning | Greensboro, NC | Internship | Dec 17 | [Apply ↗](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) |
