@@ -5,8 +5,8 @@
 Find a role, click **Apply ↗**, and land on the employer's original application page. No account required.
 
 <!-- JOBS:START -->
-📊 **438** active jobs
-🏢 **278** companies
+📊 **433** active jobs
+🏢 **274** companies
 🆕 **14** added in the last 24 hours
 📁 **8** categories with listings
 🕒 Last updated: **December 29, 2026**
@@ -87,13 +87,12 @@ _31 active listings_
 
 <h2 id="product-management">💻 Product Management</h2>
 
-_214 active listings_
+_209 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | Progress Rail | Product Management Intern - Student Support 🆕 | La Grange, IL | Internship | Dec 29 | [Apply ↗](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771475) |
 | Petmate | Associate Product Manager - Consumer Goods 🆕 | Arlington, TX | Unknown | Dec 28 | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2c76d2e1-c61d-4510-9dd1-da12bce5a54c&jobId=9201243687224_1&requisitionId=9201243687224_1) |
-| AriensCo | Product Management Intern | Brillion, WI | Internship | Dec 28 | [Apply ↗](https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353) |
 | Apex Tool Group | Product Management Intern 🆕 | Hunt Valley, MD | Internship | Dec 28 | [Apply ↗](https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors) |
 | Tacony | Associate Product Manager 🆕 | Fenton, MO | Unknown | Dec 27 | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c78c9c0-056f-440c-91d2-2fe76f77061b&jobId=9201221153444_94&requisitionId=9201221153444_94) |
 | St. Louis CITY SC | Product Management Intern | St. Louis, MO | Internship | Dec 26 | [Apply ↗](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839fa2397dff01a275d5a9306ad6) |
@@ -113,9 +112,7 @@ _214 active listings_
 | TE Connectivity | Product Management Intern | Middletown, PA | Internship | Dec 23 | [Apply ↗](https://careers.te.com/job/MIDDLETOWN-Product-Management-Intern-PA-17057-3172/1461044900/?ats=successfactors) |
 | INNIO | Product Management Intern | Waukesha, WI | Internship | Dec 23 | [Apply ↗](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) |
 | Adobe | GTM AI Product Management Intern | San Jose, CA | Internship | Dec 23 | [Apply ↗](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) |
-| T-Mobile | Product Manager Intern - AI Consumer Services | Bellevue, WA | Internship | Dec 21 | [Apply ↗](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) |
 | Santander | Digital Product Management Intern | Boston, MA | Internship | Dec 21 | [Apply ↗](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) |
-| Santander | Digital Product Management & Transformation Intern | Miami, FL | Internship | Dec 18 | [Apply ↗](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856) |
 | Rubrik | Product Management Intern - MBA | Palo Alto, CA | Internship | Dec 18 | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) |
 | Rubrik | Product Management Intern - Identity Resilience | Palo Alto, CA | Internship | Dec 18 | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) |
 | Roblox | Analytics Data Product Intern | San Mateo, CA | Internship | Dec 18 | [Apply ↗](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) |
@@ -177,7 +174,6 @@ _214 active listings_
 | Illumio | Product Management Intern - Solution Economics | Sunnyvale, CA | Internship | Nov 23 | [Apply ↗](https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101/application?embed=true) |
 | First Resonance | Product Management Intern | El Segundo, CA | Internship | Nov 23 | [Apply ↗](https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741/application?embed=true) |
 | Electric Power Engineers | Product Management Intern | Austin, TX | Internship | Nov 23 | [Apply ↗](https://careers-epeconsulting.icims.com/jobs/2449/job?mobile=true&needsRedirect=false) |
-| TransCore | Associate Product Manager | Atlanta, GA | Unknown | Nov 20 | [Apply ↗](https://recruiting2.ultipro.com/TRA1034TNSC/JobBoard/0885e26f-46c3-45cc-8f3a-b849c09d3bdd/OpportunityDetail?opportunityId=55e32159-4c95-48ea-bb03-01dbca8391c3) |
 | Jewelers Mutual Group | Product Intern | Neenah, WI | Internship | Nov 20 | [Apply ↗](https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=73e636fd-4bf6-45be-9b83-3f5d3a9315ea) |
 | CAS | Product Management Intern | Columbus, OH | Internship | Nov 20 | [Apply ↗](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=446d0048-3a4f-48d6-afd7-7cc59e589336) |
 | Megger | Product Manager Intern | Dallas, TX | Internship | Nov 19 | [Apply ↗](https://megger.wd3.myworkdayjobs.com/MeggerCareers/job/Dallas-United-States/Product-Manager-Intern_JR100870) |
@@ -265,7 +261,6 @@ _214 active listings_
 | AspenTech | Product Owner Intern - Product Management | Houston, TX | Internship | Sep 16 | [Apply ↗](https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Bedford-Massachusetts/Product-Owner-Intern---Product-Management----Summer-2027_R9471) |
 | Waymo | 2027 Summer Intern, MBA, Salesforce Product Owner | Los Angeles, CA | Summer Internship | Sep 15 | [Apply ↗](https://careers.withwaymo.com/jobs?gh_jid=8198582) |
 | NVIDIA | Product Management MBA Intern - Data Center GPU | Santa Clara, CA | Internship | Sep 15 | [Apply ↗](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Data-Center-GPU---Summer-2027_JR2025670-1) |
-| Illinois Tool Works | Product Management Intern | Troy, OH | Internship | Sep 15 | [Apply ↗](https://careers.itw.com/global/en/job/JR10105) |
 | Lowe's | Digital Product Management Intern | Charlotte, NC | Internship | Sep 14 | [Apply ↗](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Digital-Product-Management---Undergrad-Internship---Summer-2027_JR-02645845) |
 | Intuit | Product Manager Intern | Mountain View, CA | Internship | Sep 14 | [Apply ↗](https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632) |
 | TikTok | Product Manager Intern | San Jose, CA | Internship | Sep 9 | [Apply ↗](https://lifeattiktok.com/search/7649673091993454853) |
@@ -291,8 +286,13 @@ _214 active listings_
 | Vertiv | IT Systems Product Management Intern - Summer 2027 | Westerville, OH | Summer Internship | Aug 12 | [Apply ↗](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279239) |
 | TikTok | Product Manager Intern - Signal and Identity Product | San Jose, CA | Internship | Aug 12 | [Apply ↗](https://lifeattiktok.com/search/7672554809555192117) |
 | TikTok | Product Manager Intern - Commerce Ads | San Jose, CA | Internship | Aug 12 | [Apply ↗](https://lifeattiktok.com/search/7672557943224961333) |
+| TikTok | Product Manager Intern - Ads Interface and Platform | San Jose, CA | Internship | Aug 12 | [Apply ↗](https://lifeattiktok.com/search/7672562486917286149) |
+| TikTok | Product Manager Intern - Ads Interface and Platform | Seattle, WA | Internship | Aug 12 | [Apply ↗](https://lifeattiktok.com/search/7672569081632229685) |
+| TikTok | AI Safety Evaluation & Governance Product Manager Intern - Multiple Teams | San Jose, CA | Internship | Aug 11 | [Apply ↗](https://lifeattiktok.com/search/7670529537944766773) |
+| Red Ventures | Associate Product Manager - AI | Charlotte, NC | Unknown | Aug 11 | [Apply ↗](https://www.redventures.com/careers/positions/open?gh_jid=8092530) |
+| LPL Financial Holdings | Product Management New Grad - Product | Austin, TX | New Graduate | Aug 10 | [Apply ↗](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Product_R-052468-1) |
 
-_Showing the 200 newest listings. 14 more are stored in `data/jobs.json`._
+_Showing the 200 newest listings. 9 more are stored in `data/jobs.json`._
 
 <h2 id="procurement--sourcing">🛒 Procurement & Sourcing</h2>
 

@@ -318,7 +318,7 @@
     "source": "Amazon Careers",
     "source_key": "amazon",
     "source_job_id": "10493126",
-    "description": "Power that runs the world | Discover careers in OperationsOperations roles at Amazon put you at the center of how things move from a click to a doorstep. You'll help design, improve, and run systems that Fulfillment & Operations Management fulfillment-and-operations Fulfillment Center",
+    "description": "Power that runs the world | Discover careers in OperationsOperations roles at Amazon put you at the center of how things move from a click to a doorstep. You'll help design, improve, and run systems that Fulfillment & Operations Management fulfillment-ops Fulfillment Center",
     "salary_min": null,
     "salary_max": null,
     "salary_currency": null,
@@ -14612,10 +14612,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": true,
+    "active": false,
     "last_verified": "2026-12-29",
     "needs_review": false,
-    "consecutive_misses": 1,
+    "consecutive_misses": 2,
     "seed": false
   },
   {
@@ -31706,10 +31706,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": true,
+    "active": false,
     "last_verified": "2026-12-29",
     "needs_review": false,
-    "consecutive_misses": 1,
+    "consecutive_misses": 2,
     "seed": false
   },
   {
@@ -31805,10 +31805,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": true,
+    "active": false,
     "last_verified": "2026-12-29",
     "needs_review": false,
-    "consecutive_misses": 1,
+    "consecutive_misses": 2,
     "seed": false
   },
   {
@@ -36164,7 +36164,7 @@
     "active": true,
     "last_verified": "2026-12-29",
     "needs_review": false,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
@@ -36722,10 +36722,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": true,
+    "active": false,
     "last_verified": "2026-12-29",
     "needs_review": false,
-    "consecutive_misses": 1,
+    "consecutive_misses": 2,
     "seed": false
   },
   {
@@ -36920,10 +36920,10 @@
     "salary_max": null,
     "salary_currency": null,
     "sponsorship": "Unknown",
-    "active": true,
+    "active": false,
     "last_verified": "2026-12-29",
     "needs_review": false,
-    "consecutive_misses": 1,
+    "consecutive_misses": 2,
     "seed": false
   },
   {
@@ -37517,7 +37517,7 @@
     "active": true,
     "last_verified": "2026-12-29",
     "needs_review": false,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
@@ -38144,7 +38144,7 @@
     "active": true,
     "last_verified": "2026-12-29",
     "needs_review": false,
-    "consecutive_misses": 0,
+    "consecutive_misses": 1,
     "seed": false
   },
   {
