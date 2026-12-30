@@ -5,9 +5,9 @@
 Find a role, click **Apply ↗**, and land on the employer's original application page. No account required.
 
 <!-- JOBS:START -->
-📊 **432** active jobs
-🏢 **273** companies
-🆕 **10** added in the last 24 hours
+📊 **434** active jobs
+🏢 **272** companies
+🆕 **14** added in the last 24 hours
 📁 **8** categories with listings
 🕒 Last updated: **December 30, 2026**
 
@@ -87,7 +87,7 @@ _31 active listings_
 
 <h2 id="product-management">💻 Product Management</h2>
 
-_207 active listings_
+_205 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -120,7 +120,6 @@ _207 active listings_
 | DwyerOmega | Product Management Intern - Pressure & Force | Michigan City, IN | Internship | Dec 18 | [Apply ↗](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Michigan-City-IN/Product-Management-Intern---Pressure---Force_JR_1175) |
 | WEG | Product Management Intern | Duluth, GA | Internship | Dec 17 | [Apply ↗](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) |
 | State Street | Product Intern - Data Intelligence | Boston, MA | Internship | Dec 17 | [Apply ↗](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) |
-| SciPlay | Associate Product Manager | Austin, TX | Unknown | Dec 17 | [Apply ↗](https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871) |
 | FieldPulse | Associate Product Manager | Dallas, TX | Unknown | Dec 17 | [Apply ↗](https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42) |
 | 3M | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN | Internship | Dec 17 | [Apply ↗](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) |
 | Anduril | Product Manager New Grad | Washington, DC | New Graduate | Dec 16 | [Apply ↗](https://boards.greenhouse.io/andurilindustries/jobs/5277788007) |
@@ -244,7 +243,6 @@ _207 active listings_
 | IDeaS | Product Management Intern | Bloomington, MN | Internship | Oct 2 | [Apply ↗](https://ideas-sas.icims.com/jobs/42648/job?mobile=true&needsRedirect=false) |
 | C3.ai | AI Product Manager Intern - Summer 2027 | Redwood City, CA | Summer Internship | Oct 2 | [Apply ↗](https://c3.ai/job-description/8860563002?gh_jid=8860563002) |
 | C3.ai | AI Product Manager Intern | Redwood City, CA | Internship | Oct 2 | [Apply ↗](https://job-boards.greenhouse.io/c3ascend/jobs/8860562002) |
-| CoStar Group | Associate Product Manager | Sunnyvale, CA | Unknown | Oct 1 | [Apply ↗](https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Sunnyvale-US/Associate-Product-Manager---Sunnyvale--CA_R39946) |
 | BNY | Product Management Intern | Lake Mary, FL | Internship | Oct 1 | [Apply ↗](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82784) |
 | Rockwell Automation | Product Management Intern - Digital Client | Mequon, WI | Internship | Sep 30 | [Apply ↗](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Digital-Client_R26-7261) |
 | Adobe | MBA Intern - Product Manager | San Jose, CA | Internship | Sep 30 | [Apply ↗](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-MBA-Intern---Product-Manager_R172261) |
@@ -291,8 +289,10 @@ _207 active listings_
 | LPL Financial Holdings | Product Management New Grad - Product | Austin, TX | New Graduate | Aug 10 | [Apply ↗](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Product_R-052468-1) |
 | LPL Financial Holdings | Product Intern - Product | Austin, TX | Internship | Aug 10 | [Apply ↗](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918) |
 | TikTok | AI Agent Product Manager Intern - Product Infrastructure - Customer Service Platform | San Jose, CA | Internship | Aug 7 | [Apply ↗](https://lifeattiktok.com/search/7670010726514493749) |
+| Medline | MBA Intern - Product Management | Chicago, IL | Internship | Aug 7 | [Apply ↗](https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Northfield-Illinois/MBA-Intern--Product-Management---Summer-2027_R2615805) |
+| TikTok | Strategy Product Manager Intern - Platform Responsibility | San Jose, CA | Internship | Aug 6 | [Apply ↗](https://lifeattiktok.com/search/7670420287191517493) |
 
-_Showing the 200 newest listings. 7 more are stored in `data/jobs.json`._
+_Showing the 200 newest listings. 5 more are stored in `data/jobs.json`._
 
 <h2 id="procurement--sourcing">🛒 Procurement & Sourcing</h2>
 
@@ -318,10 +318,11 @@ _4 active listings_
 
 <h2 id="business-analytics">📊 Business Analytics</h2>
 
-_110 active listings_
+_111 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| DC Water | Summer Intern - Pumping Data Analytics 🆕 | Washington, DC | Summer Internship | Dec 30 | [Apply ↗](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402) |
 | SWD INC | Data Analytics - Business Intelligence Intern 🆕 | Addison, IL | Internship | Dec 29 | [Apply ↗](https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027) |
 | Cologix | Business Intelligence & Data Analytics Intern 🆕 | Ashburn, VA | Internship | Dec 29 | [Apply ↗](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply) |
 | Archer Daniels Midland | Power BI & Database Management Intern 🆕 | Decatur, IL | Internship | Dec 29 | [Apply ↗](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238) |
@@ -435,10 +436,11 @@ _110 active listings_
 
 <h2 id="project--program-management">📋 Project & Program Management</h2>
 
-_9 active listings_
+_10 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| DC Water | Summer Intern Project Management Information Systems Analyst 🆕 | Washington, DC | Summer Internship | Dec 30 | [Apply ↗](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412) |
 | Modine | Engineering - Program Management Intern | Remote | Internship | Dec 26 | [Apply ↗](https://careers.modine.com/job/Remote-EngineeringProgram-Management-Intern/1440080900/?ats=successfactors) |
 | Synopsys | Agentic AI for Digital Implementation Intern | Sunnyvale, CA | Internship | Dec 22 | [Apply ↗](https://synopsys.avature.net/careers/JobDetail/20153) |
 | General Motors | 2027 Summer Intern - Program Management, GM Defense , | Warren, MI | Summer Internship | Nov 30 | [Apply ↗](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Program-Management--GM-Defense--_JR-202622043) |
@@ -469,10 +471,12 @@ _11 active listings_
 
 <h2 id="other">📁 Other</h2>
 
-_39 active listings_
+_41 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| DC Water | Summer Intern - Operations Asset Management 🆕 | Washington, DC | Summer Internship | Dec 30 | [Apply ↗](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382) |
+| DC Water | Summer Intern - LFDC Inventory Data 🆕 | Washington, DC | Summer Internship | Dec 30 | [Apply ↗](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384) |
 | Oak Ridge National Laboratory | Postdoctoral Research Associate Intern - AI for Lab Operations 🆕 | Oak Ridge, TN | Internship | Dec 28 | [Apply ↗](https://jobs.ornl.gov/job/Oak-Ridge-Postdoctoral-Research-Associate-AI-for-Lab-Operations-TN-37830/1446358200/?ats=successfactors) |
 | Kentucky Personnel Cabinet | Team Kentucky Internship - Transportation, Department of Highways | Frankfort, KY | Internship | Dec 27 | [Apply ↗](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet) |
 | SPX Technologies | Procurement Analytics Intern | Elk Grove Village, IL | Internship | Dec 26 | [Apply ↗](https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors) |
