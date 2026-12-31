@@ -7,7 +7,7 @@ Find a role, click **Apply ↗**, and land on the employer's original applicatio
 <!-- JOBS:START -->
 📊 **437** active jobs
 🏢 **275** companies
-🆕 **9** added in the last 24 hours
+🆕 **10** added in the last 24 hours
 📁 **8** categories with listings
 🕒 Last updated: **December 31, 2026**
 
@@ -324,6 +324,7 @@ _112 active listings_
 | --- | --- | --- | --- | --- | --- |
 | U.S. Venture | Data Analytics Engineer Intern 🆕 | Green Bay, WI | Internship | Dec 30 | [Apply ↗](https://careers.usventure.com/us/en/job/R8572) |
 | DC Water | Summer Intern - Pumping Data Analytics 🆕 | Washington, DC | Summer Internship | Dec 30 | [Apply ↗](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402) |
+| Dalio Family Office | IT Data Intern - Summer 2027 🆕 | Westport, CT | Summer Internship | Dec 30 | [Apply ↗](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004) |
 | SWD INC | Data Analytics - Business Intelligence Intern 🆕 | Addison, IL | Internship | Dec 29 | [Apply ↗](https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027) |
 | Cologix | Business Intelligence & Data Analytics Intern 🆕 | Ashburn, VA | Internship | Dec 29 | [Apply ↗](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply) |
 | Archer Daniels Midland | Power BI & Database Management Intern 🆕 | Decatur, IL | Internship | Dec 29 | [Apply ↗](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238) |
@@ -427,7 +428,6 @@ _112 active listings_
 | Navy Federal | Business Intelligence Analyst Summer Associate Intern | Vienna, VA | Summer Internship | Sep 9 | [Apply ↗](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32330) |
 | Navy Federal | Business Intelligence Analyst Intern | Pensacola, FL | Internship | Sep 9 | [Apply ↗](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32262) |
 | Navy Federal | Business Intelligence Analyst Intern | Winchester, VA | Internship | Sep 9 | [Apply ↗](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32031) |
-| Barnes & Thornburg | Information Technology Data Intern | Indianapolis, IN | Internship | Sep 9 | [Apply ↗](https://jobs.ashbyhq.com/barnes/1881dbc0-846e-4805-968f-4e27d663f7b0/application?embed=true) |
 | Hewlett Packard | Business Intelligence and Infrastructure Analyst Intern | Vancouver, WA | Internship | Sep 7 | [Apply ↗](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Vancouver-Washington-United-States-of-America/Business-Intelligence-and-Infrastructure-Analysts--Intern_UNI4669-1) |
 | Travelers | Business Insights & Analytics Intern - BI&A LDP | Hartford, CT | Internship | Sep 1 | [Apply ↗](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Business-Insights---Analytics-Leadership-Development-Program--BI-A-LDP--Intern_R-52304) |
 | Johns Hopkins Applied Physics Laboratory | Sensor Systems - Data Analytics New Grad | Laurel, MD | New Graduate | Sep 1 | [Apply ↗](https://careers.jhuapl.edu/jobs/59770?icims=1) |
