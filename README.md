@@ -5,9 +5,9 @@
 Find a role, click **Apply ↗**, and land on the employer's original application page. No account required.
 
 <!-- JOBS:START -->
-📊 **430** active jobs
-🏢 **269** companies
-🆕 **4** added in the last 24 hours
+📊 **434** active jobs
+🏢 **272** companies
+🆕 **8** added in the last 24 hours
 📁 **8** categories with listings
 🕒 Last updated: **January 1, 2027**
 
@@ -25,10 +25,11 @@ Find a role, click **Apply ↗**, and land on the employer's original applicatio
 
 <h2 id="supply-chain">📦 Supply Chain</h2>
 
-_15 active listings_
+_16 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| Dollar Tree | Supply Chain Intern - Engineering & Analytics 🆕 | Chesapeake, VA | Internship | Jan 1 | [Apply ↗](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958) |
 | Vallourec | Supply Chain Planning & Business Intelligence Intern | Houston, TX | Internship | Dec 22, 2026 | [Apply ↗](https://recruiting.ultipro.com/VMS1001VMS/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=a035e5a8-6884-4478-8d10-10c9497cfa42) |
 | Lucid Motors | Intern, Supply Chain - Summer 2027 | Newark, CA | Summer Internship | Dec 9, 2026 | [Apply ↗](https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007) |
 | Lucid Motors | Intern, Supply Chain - Summer 2027 | Phoenix, AZ | Summer Internship | Dec 9, 2026 | [Apply ↗](https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007) |
@@ -85,10 +86,12 @@ _31 active listings_
 
 <h2 id="product-management">💻 Product Management</h2>
 
-_207 active listings_
+_209 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| The Church of Jesus Christ of Latter-day Saints | Product Management Technical Intern 🆕 | Riverton, UT | Internship | Jan 1 | [Apply ↗](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290) |
+| ASTM International | Product Management Intern 🆕 | Remote | Internship | Jan 1 | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1) |
 | TE Connectivity | Product Manager Intern 🆕 | Middletown, PA | Internship | Dec 30, 2026 | [Apply ↗](https://careers.te.com/job/MIDDLETOWN-Product-Manager-Intern-PA-_/1461925800/?ats=successfactors) |
 | Muon Space | Product Management Intern - Information Systems 🆕 | San Jose, CA | Internship | Dec 30, 2026 | [Apply ↗](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) |
 | Salesforce | Product Management Intern - Enterprise Security 🆕 | Seattle, WA | Internship | Dec 29, 2026 | [Apply ↗](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) |
@@ -287,10 +290,8 @@ _207 active listings_
 | TikTok | AI Safety Evaluation & Governance Product Manager Intern - Multiple Teams | San Jose, CA | Internship | Aug 11, 2026 | [Apply ↗](https://lifeattiktok.com/search/7670529537944766773) |
 | Red Ventures | Associate Product Manager - AI | Charlotte, NC | Unknown | Aug 11, 2026 | [Apply ↗](https://www.redventures.com/careers/positions/open?gh_jid=8092530) |
 | LPL Financial Holdings | Product Management New Grad - Product | Austin, TX | New Graduate | Aug 10, 2026 | [Apply ↗](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Product_R-052468-1) |
-| LPL Financial Holdings | Product Intern - Product | Austin, TX | Internship | Aug 10, 2026 | [Apply ↗](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918) |
-| TikTok | AI Agent Product Manager Intern - Product Infrastructure - Customer Service Platform | San Jose, CA | Internship | Aug 7, 2026 | [Apply ↗](https://lifeattiktok.com/search/7670010726514493749) |
 
-_Showing the 200 newest listings. 7 more are stored in `data/jobs.json`._
+_Showing the 200 newest listings. 9 more are stored in `data/jobs.json`._
 
 <h2 id="procurement--sourcing">🛒 Procurement & Sourcing</h2>
 
@@ -316,10 +317,11 @@ _4 active listings_
 
 <h2 id="business-analytics">📊 Business Analytics</h2>
 
-_109 active listings_
+_110 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| ASTM International | Additive Manufacturing Materials Data Intern 🆕 | West Conshohocken, PA | Internship | Jan 1 | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42) |
 | U.S. Venture | Data Analytics Engineer Intern 🆕 | Green Bay, WI | Internship | Dec 30, 2026 | [Apply ↗](https://careers.usventure.com/us/en/job/R8572) |
 | DC Water | Summer Intern - Pumping Data Analytics 🆕 | Washington, DC | Summer Internship | Dec 30, 2026 | [Apply ↗](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402) |
 | Dalio Family Office | IT Data Intern - Summer 2027 🆕 | Westport, CT | Summer Internship | Dec 30, 2026 | [Apply ↗](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004) |
