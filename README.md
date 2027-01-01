@@ -5,8 +5,8 @@
 Find a role, click **Apply ↗**, and land on the employer's original application page. No account required.
 
 <!-- JOBS:START -->
-📊 **434** active jobs
-🏢 **272** companies
+📊 **429** active jobs
+🏢 **269** companies
 🆕 **8** added in the last 24 hours
 📁 **8** categories with listings
 🕒 Last updated: **January 1, 2027**
@@ -317,7 +317,7 @@ _4 active listings_
 
 <h2 id="business-analytics">📊 Business Analytics</h2>
 
-_110 active listings_
+_106 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -369,7 +369,6 @@ _110 active listings_
 | Vanderbilt Mortgage and Finance | Business Analytics Intern | Maryville, TN | Internship | Dec 4, 2026 | [Apply ↗](https://claytonhomes.wd1.myworkdayjobs.com/Vanderbilt/job/Maryville-TN/Business-Analytics-Internship_JR136450) |
 | Marmon Holdings | Data Science and Business Analytics Intern | Manchester, NH | Internship | Dec 4, 2026 | [Apply ↗](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Manchester-NH/Data-Science-and-Business-Analytics-Intern_JR0000047415) |
 | IMG Academy | Research and Insights Intern - Summer 2027 | Bradenton, FL | Summer Internship | Dec 4, 2026 | [Apply ↗](https://jobs.dayforcehcm.com/en-US/imgacademy/imgacademycorporatecareers/jobs/10799) |
-| State of Iowa | Data Analytics and Visualization Intern | Des Moines, IA | Internship | Dec 2, 2026 | [Apply ↗](https://www.governmentjobs.com/careers/iowa/jobs/5567242-0) |
 | Shamrock Foods Company | Data Analytics Engineer Intern | Phoenix, AZ | Internship | Dec 1, 2026 | [Apply ↗](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) |
 | Wawa | Business Insights and Analytics Intern | Media, PA | Internship | Nov 28, 2026 | [Apply ↗](https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357) |
 | Lifeway | Summer Internship - Business Intelligence | Remote | Summer Internship | Nov 23, 2026 | [Apply ↗](https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false) |
@@ -422,9 +421,6 @@ _110 active listings_
 | SCOR | Strategy & Business Intelligence Intern | Charlotte, NC | Internship | Sep 11, 2026 | [Apply ↗](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5394) |
 | Amcor | Business Intelligence Intern | Oshkosh, WI | Internship | Sep 11, 2026 | [Apply ↗](https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/AF-Oshkosh-Division-Head-Office-WI/Business-Intelligence-Internship_REQ_95255) |
 | Constellation Energy | Business Performance & Analytics Intern | Houston, TX | Internship | Sep 10, 2026 | [Apply ↗](https://jobs.constellationenergy.com/jobs/138770?icims=1) |
-| Navy Federal | Summer Associate Intern - Business Intelligence & Data Analytics | Winchester, VA | Summer Internship | Sep 9, 2026 | [Apply ↗](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32107) |
-| Navy Federal | Business Intelligence Analyst Summer Associate Intern | Vienna, VA | Summer Internship | Sep 9, 2026 | [Apply ↗](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32330) |
-| Navy Federal | Business Intelligence Analyst Intern | Winchester, VA | Internship | Sep 9, 2026 | [Apply ↗](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32031) |
 | Hewlett Packard | Business Intelligence and Infrastructure Analyst Intern | Vancouver, WA | Internship | Sep 7, 2026 | [Apply ↗](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Vancouver-Washington-United-States-of-America/Business-Intelligence-and-Infrastructure-Analysts--Intern_UNI4669-1) |
 | Travelers | Business Insights & Analytics Intern - BI&A LDP | Hartford, CT | Internship | Sep 1, 2026 | [Apply ↗](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Business-Insights---Analytics-Leadership-Development-Program--BI-A-LDP--Intern_R-52304) |
 | Johns Hopkins Applied Physics Laboratory | Sensor Systems - Data Analytics New Grad | Laurel, MD | New Graduate | Sep 1, 2026 | [Apply ↗](https://careers.jhuapl.edu/jobs/59770?icims=1) |
@@ -468,7 +464,7 @@ _11 active listings_
 
 <h2 id="other">📁 Other</h2>
 
-_40 active listings_
+_39 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -479,7 +475,6 @@ _40 active listings_
 | MIT Lincoln Laboratory | Summer Research Program Intern - Transportation Safety and Resilience Group | Lexington, MA | Summer Internship | Dec 26, 2026 | [Apply ↗](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600/?ats=successfactors) |
 | Hubbell | Operations Intern - SAP Data Analytics | St. Louis, MO | Internship | Dec 26, 2026 | [Apply ↗](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-SAP-Data-Analytics-MO-63146/1421642600/?ats=successfactors) |
 | Henry Ford Health | Product Operations Intern - Government Products | Remote | Internship | Dec 21, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) |
-| Novonesis | Student Worker Intern - Data Pipeline Operations | Franklinton, NC | Internship | Dec 18, 2026 | [Apply ↗](https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers/job/Franklinton/Student-Worker---Data-Pipeline-Operations_JR114212) |
 | Kontoor Brands | Data Science Intern - Demand Planning | Greensboro, NC | Internship | Dec 17, 2026 | [Apply ↗](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) |
 | Bloom Energy | Procurement Data Analyst Intern | San Jose, CA | Internship | Dec 14, 2026 | [Apply ↗](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) |
 | Vanasse Hangen Brustlin | Entry Level Transportation Safety Analyst | Washington, DC | Entry Level | Nov 23, 2026 | [Apply ↗](https://careers2-vhb.icims.com/jobs/6362/job?mobile=true&needsRedirect=false) |
