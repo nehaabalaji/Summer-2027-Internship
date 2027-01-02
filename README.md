@@ -7,9 +7,9 @@ Find a role, click **Apply ↗**, and land on the employer's original applicatio
 <!-- JOBS:START -->
 📊 **429** active jobs
 🏢 **269** companies
-🆕 **8** added in the last 24 hours
+🆕 **5** added in the last 24 hours
 📁 **8** categories with listings
-🕒 Last updated: **January 1, 2027**
+🕒 Last updated: **January 2, 2027**
 
 ## Categories
 
@@ -86,7 +86,7 @@ _31 active listings_
 
 <h2 id="product-management">💻 Product Management</h2>
 
-_209 active listings_
+_208 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -94,7 +94,7 @@ _209 active listings_
 | ASTM International | Product Management Intern 🆕 | Remote | Internship | Jan 1 | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1) |
 | TE Connectivity | Product Manager Intern 🆕 | Middletown, PA | Internship | Dec 30, 2026 | [Apply ↗](https://careers.te.com/job/MIDDLETOWN-Product-Manager-Intern-PA-_/1461925800/?ats=successfactors) |
 | Muon Space | Product Management Intern - Information Systems 🆕 | San Jose, CA | Internship | Dec 30, 2026 | [Apply ↗](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) |
-| Salesforce | Product Management Intern - Enterprise Security 🆕 | Seattle, WA | Internship | Dec 29, 2026 | [Apply ↗](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) |
+| Salesforce | Product Management Intern - Enterprise Security | Seattle, WA | Internship | Dec 29, 2026 | [Apply ↗](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) |
 | Progress Rail | Product Management Intern - Student Support | La Grange, IL | Internship | Dec 29, 2026 | [Apply ↗](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771475) |
 | Petmate | Associate Product Manager - Consumer Goods | Arlington, TX | Unknown | Dec 28, 2026 | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2c76d2e1-c61d-4510-9dd1-da12bce5a54c&jobId=9201243687224_1&requisitionId=9201243687224_1) |
 | Apex Tool Group | Product Management Intern | Hunt Valley, MD | Internship | Dec 28, 2026 | [Apply ↗](https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors) |
@@ -151,7 +151,6 @@ _209 active listings_
 | Tanium | Product Management Intern | Durham, NC | Internship | Dec 4, 2026 | [Apply ↗](https://job-boards.greenhouse.io/tanium/jobs/8181019) |
 | REGENT | Product Strategy Intern | North Kingstown, RI | Internship | Dec 4, 2026 | [Apply ↗](https://jobs.ashbyhq.com/regent/0b323eda-0f0e-4e8f-bb02-d576f319c3b1/application?embed=true) |
 | WoodmenLife | Product Owner Intern | Omaha, NE | Internship | Dec 3, 2026 | [Apply ↗](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009) |
-| Panduit | Product Management Intern | Tinley Park, IL | Internship | Dec 3, 2026 | [Apply ↗](https://panduit.wd1.myworkdayjobs.com/InternCoOp/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438) |
 | Lennox International | Product Management Intern | Columbia, SC | Internship | Dec 3, 2026 | [Apply ↗](https://uscareers-lennox.icims.com/jobs/59840/job?mobile=true&needsRedirect=false) |
 | Honeywell | Product Management Intern | Richardson, TX | Internship | Dec 3, 2026 | [Apply ↗](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518) |
 | Veradigm | Product Management Intern | Raleigh, NC | Internship | Dec 1, 2026 | [Apply ↗](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) |
@@ -290,8 +289,9 @@ _209 active listings_
 | TikTok | AI Safety Evaluation & Governance Product Manager Intern - Multiple Teams | San Jose, CA | Internship | Aug 11, 2026 | [Apply ↗](https://lifeattiktok.com/search/7670529537944766773) |
 | Red Ventures | Associate Product Manager - AI | Charlotte, NC | Unknown | Aug 11, 2026 | [Apply ↗](https://www.redventures.com/careers/positions/open?gh_jid=8092530) |
 | LPL Financial Holdings | Product Management New Grad - Product | Austin, TX | New Graduate | Aug 10, 2026 | [Apply ↗](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Product_R-052468-1) |
+| LPL Financial Holdings | Product Intern - Product | Austin, TX | Internship | Aug 10, 2026 | [Apply ↗](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918) |
 
-_Showing the 200 newest listings. 9 more are stored in `data/jobs.json`._
+_Showing the 200 newest listings. 8 more are stored in `data/jobs.json`._
 
 <h2 id="procurement--sourcing">🛒 Procurement & Sourcing</h2>
 
@@ -317,15 +317,15 @@ _4 active listings_
 
 <h2 id="business-analytics">📊 Business Analytics</h2>
 
-_106 active listings_
+_107 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | ASTM International | Additive Manufacturing Materials Data Intern 🆕 | West Conshohocken, PA | Internship | Jan 1 | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42) |
 | U.S. Venture | Data Analytics Engineer Intern 🆕 | Green Bay, WI | Internship | Dec 30, 2026 | [Apply ↗](https://careers.usventure.com/us/en/job/R8572) |
-| DC Water | Summer Intern - Pumping Data Analytics 🆕 | Washington, DC | Summer Internship | Dec 30, 2026 | [Apply ↗](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402) |
+| DC Water | Summer Intern - Pumping Data Analytics | Washington, DC | Summer Internship | Dec 30, 2026 | [Apply ↗](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402) |
 | Dalio Family Office | IT Data Intern - Summer 2027 🆕 | Westport, CT | Summer Internship | Dec 30, 2026 | [Apply ↗](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004) |
-| SWD INC | Data Analytics - Business Intelligence Intern 🆕 | Addison, IL | Internship | Dec 29, 2026 | [Apply ↗](https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027) |
+| SWD INC | Data Analytics - Business Intelligence Intern | Addison, IL | Internship | Dec 29, 2026 | [Apply ↗](https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027) |
 | Cologix | Business Intelligence & Data Analytics Intern | Ashburn, VA | Internship | Dec 29, 2026 | [Apply ↗](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply) |
 | Archer Daniels Midland | Power BI & Database Management Intern | Decatur, IL | Internship | Dec 29, 2026 | [Apply ↗](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238) |
 | Milwaukee Bucks | Research and Insights Intern | Milwaukee, WI | Internship | Dec 28, 2026 | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201853491206_1&requisitionId=9201853491206_1) |
@@ -377,6 +377,7 @@ _106 active listings_
 | Southern Farm Bureau Life Insurance | Business Intelligence - Data Insights Intern | Jackson, MS | Internship | Nov 20, 2026 | [Apply ↗](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=e98034f4-8629-4425-8007-7f5446ca3e39) |
 | Park National Bank | Business Intelligence Intern | Newark, OH | Internship | Nov 20, 2026 | [Apply ↗](https://recruiting.ultipro.com/par1025pnatb/JobBoard/78198a68-8e94-4f76-b970-3a27214b2ee3/OpportunityDetail?opportunityId=c0ff78ff-35ff-41dc-ac4e-e5915f9735a4) |
 | John Deere | Data Analytics Student Intern - Data and Analytics | Des Moines, IA | Internship | Nov 20, 2026 | [Apply ↗](https://johndeere.eightfold.ai/careers/job/137484575742) |
+| Greenheck Group | Data Analyst Co - op 🆕 | Schofield, WI | Co-op | Nov 20, 2026 | [Apply ↗](https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Data-Analyst-Co-op_JR104734-1) |
 | Great Southern Wood Preserving | Engineering Intern - Data Analyst | Abbeville, AL | Internship | Nov 20, 2026 | [Apply ↗](https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=63980dd2-ba31-4338-b0a6-2556736485a1) |
 | Fund for Public Health in New York City | Food Access Data Intern | Brooklyn, NY | Internship | Nov 20, 2026 | [Apply ↗](https://jobs.dayforcehcm.com/en-US/fphny/candidateportal/jobs/3882) |
 | Vibrantz Technologies | Business Intelligence Intern | Houston, TX | Internship | Nov 19, 2026 | [Apply ↗](https://vibrantz.wd503.myworkdayjobs.com/vibrantzcareers/job/Houston-TX/Intern---Business-Intelligence_REQ269127) |
@@ -434,7 +435,7 @@ _9 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| DC Water | Summer Intern Project Management Information Systems Analyst 🆕 | Washington, DC | Summer Internship | Dec 30, 2026 | [Apply ↗](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412) |
+| DC Water | Summer Intern Project Management Information Systems Analyst | Washington, DC | Summer Internship | Dec 30, 2026 | [Apply ↗](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412) |
 | Modine | Engineering - Program Management Intern | Remote | Internship | Dec 26, 2026 | [Apply ↗](https://careers.modine.com/job/Remote-EngineeringProgram-Management-Intern/1440080900/?ats=successfactors) |
 | Synopsys | Agentic AI for Digital Implementation Intern | Sunnyvale, CA | Internship | Dec 22, 2026 | [Apply ↗](https://synopsys.avature.net/careers/JobDetail/20153) |
 | General Motors | 2027 Summer Intern - Program Management, GM Defense , | Warren, MI | Summer Internship | Nov 30, 2026 | [Apply ↗](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Program-Management--GM-Defense--_JR-202622043) |
@@ -468,8 +469,8 @@ _39 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| DC Water | Summer Intern - Operations Asset Management 🆕 | Washington, DC | Summer Internship | Dec 30, 2026 | [Apply ↗](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382) |
-| DC Water | Summer Intern - LFDC Inventory Data 🆕 | Washington, DC | Summer Internship | Dec 30, 2026 | [Apply ↗](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384) |
+| DC Water | Summer Intern - Operations Asset Management | Washington, DC | Summer Internship | Dec 30, 2026 | [Apply ↗](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382) |
+| DC Water | Summer Intern - LFDC Inventory Data | Washington, DC | Summer Internship | Dec 30, 2026 | [Apply ↗](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384) |
 | Kentucky Personnel Cabinet | Team Kentucky Internship - Transportation, Department of Highways | Frankfort, KY | Internship | Dec 27, 2026 | [Apply ↗](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet) |
 | SPX Technologies | Procurement Analytics Intern | Elk Grove Village, IL | Internship | Dec 26, 2026 | [Apply ↗](https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors) |
 | MIT Lincoln Laboratory | Summer Research Program Intern - Transportation Safety and Resilience Group | Lexington, MA | Summer Internship | Dec 26, 2026 | [Apply ↗](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600/?ats=successfactors) |
