@@ -90,6 +90,7 @@ _208 active listings_
 
 | Company | Position | Location | Type | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| WoodmenLife | Product Owner Intern | Omaha, NE | Internship | Jan 2 | [Apply ↗](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3050) |
 | The Church of Jesus Christ of Latter-day Saints | Product Management Technical Intern 🆕 | Riverton, UT | Internship | Jan 1 | [Apply ↗](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290) |
 | ASTM International | Product Management Intern 🆕 | Remote | Internship | Jan 1 | [Apply ↗](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1) |
 | TE Connectivity | Product Manager Intern 🆕 | Middletown, PA | Internship | Dec 30, 2026 | [Apply ↗](https://careers.te.com/job/MIDDLETOWN-Product-Manager-Intern-PA-_/1461925800/?ats=successfactors) |
@@ -150,7 +151,6 @@ _208 active listings_
 | TikTok | Product Operations Project Intern - Search Model Data | San Jose, CA | Internship | Dec 4, 2026 | [Apply ↗](https://lifeattiktok.com/search/7715241627905100037) |
 | Tanium | Product Management Intern | Durham, NC | Internship | Dec 4, 2026 | [Apply ↗](https://job-boards.greenhouse.io/tanium/jobs/8181019) |
 | REGENT | Product Strategy Intern | North Kingstown, RI | Internship | Dec 4, 2026 | [Apply ↗](https://jobs.ashbyhq.com/regent/0b323eda-0f0e-4e8f-bb02-d576f319c3b1/application?embed=true) |
-| WoodmenLife | Product Owner Intern | Omaha, NE | Internship | Dec 3, 2026 | [Apply ↗](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009) |
 | Lennox International | Product Management Intern | Columbia, SC | Internship | Dec 3, 2026 | [Apply ↗](https://uscareers-lennox.icims.com/jobs/59840/job?mobile=true&needsRedirect=false) |
 | Honeywell | Product Management Intern | Richardson, TX | Internship | Dec 3, 2026 | [Apply ↗](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518) |
 | Veradigm | Product Management Intern | Raleigh, NC | Internship | Dec 1, 2026 | [Apply ↗](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) |
